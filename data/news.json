@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:46:21.824898+00:00",
+  "updatedAt": "2026-12-18T00:40:55.141217+00:00",
   "categories": [
     "World News",
     "Bangladesh",
@@ -22,22 +22,130 @@
     "Politics",
     "Cybersecurity"
   ],
-  "total": 1215,
+  "total": 1208,
   "languageTotals": {
-    "en": 1215,
-    "bn": 1702
+    "en": 1208,
+    "bn": 1713
   },
   "articlesByLanguage": {
     "en": [
       {
+        "id": "3a05a8bd7bf0981dfd41",
+        "title": "Premier League: 10 things to look out for this weekend - The Guardian",
+        "summary": "Premier League: 10 things to look out for this weekend The Guardian",
+        "content": "Premier League: 10 things to look out for this weekend The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVjFQUnUyZkNqMUZITDBOYXVHZWlZVXk5blFfZG5pWXVubC03aDBYSjFlMUl5UWNuNXNqNUtaYkE5ZlJDRnAyRThveE5RVFNiU0hIdE9YdjRXTGpwNElVV2FTZVRKZ2stRl91YjlZVnRzRjBUWEFxczRISk81V0FPVlJVMFJxWWI5UDZ5Y0xkUmVzc0NfeEhURnVsTUY5a0UyQmVsVQ?oc=5",
+        "publisher": "The Guardian",
+        "category": "Football",
+        "published": "2026-12-18T00:03:00+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "34b86d1d95862781166d",
+        "title": "Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments - Deadline",
+        "summary": "Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments Deadline",
+        "content": "Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments Deadline",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkV5WHlYYm1VeXR0N0xQT1VLUjZMQTZ3VE8yWDV1clp4QUVMYkZOYTQxSGVkZGtkUHVvQ3libF81LXVxdDlJNnpQdmJ1M1JlZXFpWmJBVzFVM1lFNG1GQUd6Y29VNGNycjBlZGtkdmVBM2lSdkY0MEc5V1pxa2h3WjRGbHBuR0U?oc=5",
+        "publisher": "Deadline",
+        "category": "Movies & TV",
+        "published": "2026-12-17T22:04:00+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "ba0f8de37a34e928ff55",
+        "title": "MarketWatch: Stock Market News - Financial News - MarketWatch",
+        "summary": "MarketWatch: Stock Market News - Financial News MarketWatch",
+        "content": "MarketWatch: Stock Market News - Financial News MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
+        "publisher": "MarketWatch",
+        "category": "Markets & Finance",
+        "published": "2026-12-17T21:55:25+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "7cb87945860b642ea180",
+        "title": "Donald Trump - AP News",
+        "summary": "Donald Trump AP News",
+        "content": "Donald Trump AP News",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5",
+        "publisher": "AP News",
+        "category": "Politics",
+        "published": "2026-12-17T21:07:45+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
         "id": "2d5c98d0bdf89b31dd41",
-        "title": "Burnham promises to scrap Lords in policy-packed 10-year plan - BBC",
-        "summary": "Burnham promises to scrap Lords in policy-packed 10-year plan BBC",
-        "content": "Burnham promises to scrap Lords in policy-packed 10-year plan BBC",
+        "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details - BBC",
+        "summary": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details BBC",
+        "content": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details BBC",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETEVCYi1yeU1XM0x3V3Q3a21EcFh5UFJrcnpRM3Y4VVIzMTd5UEpNTE1meHZ2N2szNlRCZnprLVMxcDg2YWJIbS1kZmpKeHpiM0R1LW82VGV3Vms?oc=5",
         "publisher": "BBC",
         "category": "Politics",
-        "published": "2026-12-17T18:41:42+00:00",
+        "published": "2026-12-17T20:47:12+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "78aa1656af967f168bd9",
+        "title": "Science’s 2026 Breakthrough of the Year: AI transforms math - Science | AAAS",
+        "summary": "Science’s 2026 Breakthrough of the Year: AI transforms math Science | AAAS",
+        "content": "Science’s 2026 Breakthrough of the Year: AI transforms math Science | AAAS",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01Y3BsU2dMbGtWS1N0Y3BtSEdReUt5OGVSNVRrbm1jTS0tOTRkVmEtZkFrWjFhZG5NbTBxVXFpTmxQbEV4SUZUMGJHdkFwWUpkRmROOXhRYVc2WE1zbVJiTGZOSGFnRkNo?oc=5",
+        "publisher": "Science | AAAS",
+        "category": "Science",
+        "published": "2026-12-17T19:21:58+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "70e1c892d5e2f0dd0108",
+        "title": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 - Cricbuzz",
+        "summary": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 Cricbuzz",
+        "content": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 Cricbuzz",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WTVRyOEp5R3JPRFJxTGlEN3djcjJDT0w1Z2tYaEoza1BaVUQyblg5b2VoY0d5Zks0NGNsREFQQWo4c3d1SUpjdWYtdjZMY3VZakVOWlc3S1B6QTFxdWtrVzRzMjdtbVVhWld4V3ZQR096NGd4M2ZnZFN3?oc=5",
+        "publisher": "Cricbuzz",
+        "category": "Cricket",
+        "published": "2026-12-17T19:11:08+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "ff44a7a505941079a4a9",
+        "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them - Nature",
+        "summary": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them Nature",
+        "content": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them Nature",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tU210MFgtelQ2WUZFVEsxOHBmYnRseGRNQWl2NnBYMlo5elA1bXU0Wmx3c3hESHM2dEFTNEJfV2tDcmdpa3kzRWRWRkFqc0RrX3JucmRCcTdCX1RYd09F?oc=5",
+        "publisher": "Nature",
+        "category": "Science",
+        "published": "2026-12-17T19:01:31+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "3976d8873fdf5bfcb2c2",
+        "title": "Entertainment & Arts - BBC",
+        "summary": "Entertainment & Arts BBC",
+        "content": "Entertainment & Arts BBC",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIb2tGblBBcDNpYjVaZUZETDFfbWZpMFhOdHZMU3BuZ29OTFYzWXZFa3JFOVlsRC10UERRRXNpejNHUEdGOHFsTGZvY1NzMm13V25XZDloUTh5dw?oc=5",
+        "publisher": "BBC",
+        "category": "Entertainment",
+        "published": "2026-12-17T18:45:37+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "de4fb0f79aff8619285f",
+        "title": "Mistral takes aim at China’s open AI dominance with two new models - TechCrunch",
+        "summary": "Mistral takes aim at China’s open AI dominance with two new models TechCrunch",
+        "content": "Mistral takes aim at China’s open AI dominance with two new models TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5",
+        "publisher": "TechCrunch",
+        "category": "Artificial Intelligence",
+        "published": "2026-12-17T18:29:37+00:00",
         "lang": "en",
         "image": ""
       },
@@ -54,18 +162,6 @@
         "image": ""
       },
       {
-        "id": "70e1c892d5e2f0dd0108",
-        "title": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 - Cricbuzz",
-        "summary": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 Cricbuzz",
-        "content": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 Cricbuzz",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WTVRyOEp5R3JPRFJxTGlEN3djcjJDT0w1Z2tYaEoza1BaVUQyblg5b2VoY0d5Zks0NGNsREFQQWo4c3d1SUpjdWYtdjZMY3VZakVOWlc3S1B6QTFxdWtrVzRzMjdtbVVhWld4V3ZQR096NGd4M2ZnZFN3?oc=5",
-        "publisher": "Cricbuzz",
-        "category": "Cricket",
-        "published": "2026-12-17T18:00:21+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
         "id": "5486830d3d941b3b950e",
         "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation - AP News",
         "summary": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation AP News",
@@ -78,14 +174,50 @@
         "image": ""
       },
       {
-        "id": "ba0f8de37a34e928ff55",
-        "title": "MarketWatch: Stock Market News - Financial News - MarketWatch",
-        "summary": "MarketWatch: Stock Market News - Financial News MarketWatch",
-        "content": "MarketWatch: Stock Market News - Financial News MarketWatch",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
-        "publisher": "MarketWatch",
-        "category": "Markets & Finance",
-        "published": "2026-12-17T15:54:41+00:00",
+        "id": "d08c0fbfc5c046c97d33",
+        "title": "Saudi Arabia buried two executed Bangladeshis without Dhaka’s knowledge: ministry - The Daily Star",
+        "summary": "Saudi Arabia buried two executed Bangladeshis without Dhaka’s knowledge: ministry The Daily Star",
+        "content": "Saudi Arabia buried two executed Bangladeshis without Dhaka’s knowledge: ministry The Daily Star",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSlR3OF9lcWdZY3RjNXFLOEktR0RPUlU4dk9QV1FiUlNhNHk3Nk9adGJ1VHhMci10QnZMSG9HWWtDYk5iQ1NuSGRXM2RyX2lfSEl5WlVLdWZwTHdVRGVZR0diX1FncDBZMUpOZlR6UURIRnZSWjRJSGhFeGtsOGFZYzBGS3JfdmdGYjlmMFNBeFlLZHJRTDFha1E2UjBhSi1QOExHUkR3M2xXeHEyV3FlRDF3N0FfUVNpdmtJREpfMTBVNTVSc3pqNUUyRmNIT3Vucm1tVDdDY0xoeHJvRXBYSA?oc=5",
+        "publisher": "The Daily Star",
+        "category": "Bangladesh",
+        "published": "2026-12-17T17:02:45+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "f9a2a2e4aa2a549326f1",
+        "title": "News in Bangladesh | Most Popular Newspaper in BD - Prothom Alo English",
+        "summary": "News in Bangladesh | Most Popular Newspaper in BD Prothom Alo English",
+        "content": "News in Bangladesh | Most Popular Newspaper in BD Prothom Alo English",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QbkhpbXE0RXgtcWp4aWpjSDd5b2I4T3F6MkI3cjBDTk9vSEZkVlMwNFZwbDVjbWFLX0I1N0lqdlNrZ3NWbkhncDZYMVM?oc=5",
+        "publisher": "Prothom Alo English",
+        "category": "Bangladesh",
+        "published": "2026-12-17T14:40:55+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "cf6a76355da83ecbebfd",
+        "title": "At a glance: What's in Andy Burnham's 10-year plan? - BBC",
+        "summary": "At a glance: What's in Andy Burnham's 10-year plan? BBC",
+        "content": "At a glance: What's in Andy Burnham's 10-year plan? BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IdUZLdDRyNE9OejZKajV4a2IzT1R4cXI4VU5SeEx4REdqaWV0SU5lM3pCTEgxZnhQYU5PT210OWZUbUdpelhjVnFRYlJEREloZndDY2h0MGZuX0k?oc=5",
+        "publisher": "BBC",
+        "category": "Politics",
+        "published": "2026-12-17T14:24:29+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "13420c3c296d24c5aac8",
+        "title": "THR Charts - The Hollywood Reporter",
+        "summary": "THR Charts The Hollywood Reporter",
+        "content": "THR Charts The Hollywood Reporter",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DOUhYZTVTYlBIU3lGbWQ0akJYbnNtMnJxY1VPeXBEd1FQSWtrSWlCdHNEeFNNUW54aktkY2FqaVlKMTRjanNtZlVHYk54MkNQdjJOOEhB?oc=5",
+        "publisher": "The Hollywood Reporter",
+        "category": "Movies & TV",
+        "published": "2026-12-17T14:15:51+00:00",
         "lang": "en",
         "image": ""
       },
@@ -134,6 +266,18 @@
         "publisher": "Eurogamer.net",
         "category": "Gaming",
         "published": "2026-12-17T14:00:00+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "fcf6d006e53518e1aa1e",
+        "title": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly – video - The Guardian",
+        "summary": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly – video The Guardian",
+        "content": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly – video The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUVJVVNlMUFRdVhEb0tONzAyNzA0c0RCTWtiSjYtMnJhTmtiNEhYeXMxTzBCRkpOb3lQZTl1aDRnRzFFbkdCcElkcUVsU2FWajlKSDFnMkI4d0VJMlFocHVqWF9aeVJZWU5LN0Y4dG9wVS1NamFVNjZYSXE3S2RfdzdRN21LOTdKNnZQZFl0aVREaWZqTm12c3hGV2Vld0pzSXZZLXB4RmNlMWhuOVRQWHJhb0NhajBlMGptaFV6ZTc0emgxT2ZtNw?oc=5",
+        "publisher": "The Guardian",
+        "category": "Football",
+        "published": "2026-12-17T13:50:00+00:00",
         "lang": "en",
         "image": ""
       },
@@ -282,6 +426,18 @@
         "image": ""
       },
       {
+        "id": "b96b9f7ceabd37d66c07",
+        "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see - MarketWatch",
+        "summary": "The stock market is pricing in almost double the recession risk that Wall Street economists see MarketWatch",
+        "content": "The stock market is pricing in almost double the recession risk that Wall Street economists see MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaThjX0JPaEdIM1piUGc0RXdBcElSaGk1V3Yxa1pSd0VsMWNJZXhYUGJkdWZWQUZ4REJYMjh6OEI1aXNjVy1ZVVBfai0tOVRNVDByUUpXUVMta0VDcjFCNG1MU0hLWVRPeXVETk51R1JRRmU5SGpyaDk5eWlybTF4SERiTlhKU2R2ZjFjQkpweFBha2UtTUF1SDJTLTlwWFYyZV90X1dTSTZmLVBaREtfaDI2Q0RzcFpySjBYcDRoRTNhVXhSemU2MXhwdm5Tc0c0a2VoQw?oc=5",
+        "publisher": "MarketWatch",
+        "category": "Markets & Finance",
+        "published": "2026-12-17T09:51:00+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
         "id": "ca8374b5abe75d561f2a",
         "title": "These 10 charts show what changed in AI in 2026 - MIT Technology Review",
         "summary": "These 10 charts show what changed in AI in 2026 MIT Technology Review",
@@ -294,6 +450,18 @@
         "image": ""
       },
       {
+        "id": "74c28d4c0b305ff46fd1",
+        "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more - ESPN",
+        "summary": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more ESPN",
+        "content": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more ESPN",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pPOW90S3lHZXlyNGtLcGozdDhMQkg3Y3d0aU5UcnNnSWdSQ1pmNjIzOFVXVnZXcEZ1MmRFYUJPNzRMdm93OXZYdVJyY1dJbDdSaXZfaHd4bGhQeGZTYnR0LTFiRTBUNDVOdWdldnZIMlBEWlk5VndodF9lSGxuV3J4X21RYjV2cHlldXdDdm9vaFdiVU5Z?oc=5",
+        "publisher": "ESPN",
+        "category": "Football",
+        "published": "2026-12-17T08:00:00+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
         "id": "e59022d65358fef395a5",
         "title": "France - AP News",
         "summary": "France AP News",
@@ -302,6 +470,18 @@
         "publisher": "AP News",
         "category": "Politics",
         "published": "2026-12-17T07:45:22+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "76a484c68e2c9e791606",
+        "title": "Samsung to expand Texas chip investment to $133 billion, add three more plants - Reuters",
+        "summary": "Samsung to expand Texas chip investment to $133 billion, add three more plants Reuters",
+        "content": "Samsung to expand Texas chip investment to $133 billion, add three more plants Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
+        "publisher": "Reuters",
+        "category": "World News",
+        "published": "2026-12-17T04:56:53+00:00",
         "lang": "en",
         "image": ""
       },
@@ -378,6 +558,42 @@
         "image": ""
       },
       {
+        "id": "515759fd3825b10ceba4",
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop - TechCrunch",
+        "summary": "Meta’s Muse can now make images and videos, so brace for holiday AI slop TechCrunch",
+        "content": "Meta’s Muse can now make images and videos, so brace for holiday AI slop TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJCSms5ZEJJMjZqSVJPVmM1YkdhT29yZFhIaEMtWmxYbHRaZDYtRWJLUUM4YWdDMEN6VDBmdzUwVnJoYUlWZk1KQ1FTZzZzckg0YjItWGZSb0I4N1RiQm1vS2o3OWM5cGZSbXJ0WDNuX2t3TE9aRmNxb3pZaXZtWDd4WV9jejRDaGJUcktQNTBHSjN5NVdaS1FCQnRZcmV1QnZwTFYxOTQ?oc=5",
+        "publisher": "TechCrunch",
+        "category": "Artificial Intelligence",
+        "published": "2026-12-17T01:09:22+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "764538ba6f996a03b7fb",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch",
+        "summary": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive TechCrunch",
+        "content": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5",
+        "publisher": "TechCrunch",
+        "category": "Artificial Intelligence",
+        "published": "2026-12-17T00:21:58+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "3d909b5b20973e7e682b",
+        "title": "Hubble Space Telescope - NASA (.gov)",
+        "summary": "Hubble Space Telescope NASA (.gov)",
+        "content": "Hubble Space Telescope NASA (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCbkktbVc0MlZ0RG83bzI0THZaajQtYkxPTHN0YXhjR0tNT3RQUWJKSm9fYi1wZ2VjT1dERkFsWVVCRlh5b01BTnRzeF9vWm12OFE?oc=5",
+        "publisher": "NASA (.gov)",
+        "category": "Space",
+        "published": "2026-12-16T23:37:15+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
         "id": "46877bf617c363031df6",
         "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months - Carbon Brief",
         "summary": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months Carbon Brief",
@@ -426,18 +642,6 @@
         "image": ""
       },
       {
-        "id": "13420c3c296d24c5aac8",
-        "title": "THR Charts - The Hollywood Reporter",
-        "summary": "THR Charts The Hollywood Reporter",
-        "content": "THR Charts The Hollywood Reporter",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DOUhYZTVTYlBIU3lGbWQ0akJYbnNtMnJxY1VPeXBEd1FQSWtrSWlCdHNEeFNNUW54aktkY2FqaVlKMTRjanNtZlVHYk54MkNQdjJOOEhB?oc=5",
-        "publisher": "The Hollywood Reporter",
-        "category": "Movies & TV",
-        "published": "2026-12-16T21:58:15+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
         "id": "af80eeba8bab4b157676",
         "title": "EXCLUSIVE: Goya Foods explores options including sale, sources say - Reuters",
         "summary": "EXCLUSIVE: Goya Foods explores options including sale, sources say Reuters",
@@ -482,18 +686,6 @@
         "publisher": "TechCrunch",
         "category": "Technology",
         "published": "2026-12-16T20:48:54+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "3d909b5b20973e7e682b",
-        "title": "Hubble Space Telescope - NASA (.gov)",
-        "summary": "Hubble Space Telescope NASA (.gov)",
-        "content": "Hubble Space Telescope NASA (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCbkktbVc0MlZ0RG83bzI0THZaajQtYkxPTHN0YXhjR0tNT3RQUWJKSm9fYi1wZ2VjT1dERkFsWVVCRlh5b01BTnRzeF9vWm12OFE?oc=5",
-        "publisher": "NASA (.gov)",
-        "category": "Space",
-        "published": "2026-12-16T20:27:29+00:00",
         "lang": "en",
         "image": ""
       },
@@ -666,6 +858,18 @@
         "image": ""
       },
       {
+        "id": "7a73f955e58d47f6344e",
+        "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry - CNBC",
+        "summary": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry CNBC",
+        "content": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry CNBC",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWNUbGI0YzB2WVJDdjA0VEYtVm9zU3BlRnRXUUlUMzVfOU5hWjRjc3B5SG5tV0xmd3F1WnVGUE5ZaGtTX2wzbUtKdExBMGRabkhyMlBral9QQ2hTYWNTRVZMbzVCUUsxN01FdktFWGVrcUFfUzlRMkVLcTBid2dveVVkb3owUnBCU0c4cXNfLWpjdGVGd3BLOFo1dWXSAaIBQVVfeXFMUGlmV1NaMGN4dTljWS13TjVMMWhwNnBVQ1k5bmI4ZXJSWm9nRGxHSFVPRG83YXFySEhIYkJzOWNKcDcwWnZGZ0RPalVMREhhQ3RmY2dGQkV3QkRydWttXzBYMWRuek9pQmFmREtHZzNQYjZMV2NfWlJTd0dzNGM1bGpoM2pscGU2VVVWbjBmS01ZemZNUjhUQWR4d1hHWkdxMUZB?oc=5",
+        "publisher": "CNBC",
+        "category": "Markets & Finance",
+        "published": "2026-12-16T17:23:58+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
         "id": "156e54554763227608d1",
         "title": "‘Harry Potter And The Philosopher’s Stone’ Red Carpet Premiere Photos - Deadline",
         "summary": "‘Harry Potter And The Philosopher’s Stone’ Red Carpet Premiere Photos Deadline",
@@ -698,6 +902,18 @@
         "publisher": "Sky & Telescope",
         "category": "Space",
         "published": "2026-12-16T16:25:36+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "20bff021272f37872be1",
+        "title": "How Nahid Rana came in late, and earned big in the IPL auction - Cricbuzz",
+        "summary": "How Nahid Rana came in late, and earned big in the IPL auction Cricbuzz",
+        "content": "How Nahid Rana came in late, and earned big in the IPL auction Cricbuzz",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWNzNWc3ei1xR2Z0eDdOTGpUeFhHbUhNaURmcnZkNEhYdDhNMmg4QWN2MEgwTzFJV19pRVByYkRma1p1Q0dGU213RGZSNjNNdGIzSXJQRDdhdHVNNE5pNldsZUFZeVN3MHF3Z3RZaHpJdi1iaTM1Y2R6MkdlQ1VWbFlPZjhaQ2JsbXl4U2syQmVVMjNDWU8xMktaOFU5WHlTcWxYc1I4MGVkYi1RejVOa0psMG05WUVWeXc?oc=5",
+        "publisher": "Cricbuzz",
+        "category": "Cricket",
+        "published": "2026-12-16T16:17:25+00:00",
         "lang": "en",
         "image": ""
       },
@@ -866,6 +1082,18 @@
         "publisher": "Eurogamer.net",
         "category": "Gaming",
         "published": "2026-12-16T15:01:40+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "e6003e8f2665327b42b1",
+        "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table - The Guardian",
+        "summary": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table The Guardian",
+        "content": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQkY4MHZPYV9oZk1uZTlGek1yc1Z0ZlhCOHNPUWdTRERCR0Z6SU5rNWJObzJhUldXNUNNMjI1MG9YXzI3V0tnR1p2NG1fUjVXNzhNcTZBWTg0UGsyOGZHVFBfQlM3QlpuWW0xZmVDc091UjhvdDN6SGk5ZWdXMWJUcDJGRnFkUnhKeUVfX3FCQzJwZ2EtUEpsNlRCMzE0c1R5U0FTbG81aHFhSjJBVWc?oc=5",
+        "publisher": "The Guardian",
+        "category": "Football",
+        "published": "2026-12-16T15:00:00+00:00",
         "lang": "en",
         "image": ""
       },
@@ -1262,6 +1490,18 @@
         "publisher": "CNBC",
         "category": "Markets & Finance",
         "published": "2026-12-16T10:12:03+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "b5552ec285a688530706",
+        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs - BBC",
+        "summary": "UK inflation rate holds steady as cheaper fuel offsets higher food costs BBC",
+        "content": "UK inflation rate holds steady as cheaper fuel offsets higher food costs BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90cUhsVlZVNm5fTEgzZjltU3piV3I3NHV3VGlQbDVXSGY0QlR1VVBORXJhcGpRYkh6OUJiYTY3dzAxSUI2NkhrU0pnd0RXaG5Rc0hQbG9NTUVHSm8?oc=5",
+        "publisher": "BBC",
+        "category": "Economy",
+        "published": "2026-12-16T09:11:30+00:00",
         "lang": "en",
         "image": ""
       },
@@ -2214,6 +2454,18 @@
         "image": ""
       },
       {
+        "id": "9e145dc56a91382a871d",
+        "title": "Man City appeal: Is this the beginning of the end or just the end of the beginning? - BBC",
+        "summary": "Man City appeal: Is this the beginning of the end or just the end of the beginning? BBC",
+        "content": "Man City appeal: Is this the beginning of the end or just the end of the beginning? BBC",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tRFBQTFNGVE1COFNEcF9aQWh5YlZmZWI5UThGcmF1NmNCT01hakQ1M096eS14LUxVbFl3eWRld1JvWWlxcjNZdzFBckZkaW5ZVUJ1eWd2Mjc3ZVEyeHRvdHo1NENjMm1R?oc=5",
+        "publisher": "BBC",
+        "category": "Football",
+        "published": "2026-12-15T14:41:19+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
         "id": "02c9584cbfc1c31e710c",
         "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us! - The Guardian",
         "summary": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us! The Guardian",
@@ -2342,6 +2594,18 @@
         "publisher": "BBC",
         "category": "Football",
         "published": "2026-12-15T13:11:14+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "18841778b293484e8ab6",
+        "title": "The Witcher 4 Developer Isn’t Worried About Appealing To Everyone - GameSpot",
+        "summary": "The Witcher 4 Developer Isn’t Worried About Appealing To Everyone GameSpot",
+        "content": "The Witcher 4 Developer Isn’t Worried About Appealing To Everyone GameSpot",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUl6T0xQUmJqWXBHU19FekpkWFRXOHBla05VY1oxYUpvLUtvTXFuQ1NOUXJQenFPdi00bWJpdnhyZUFzMFRzSThhcUV5Vm00aklZZnlLd2tuaVNkMDdaall0ZWEyV3lua2Nhejk4TEVHZmJSN3RZSno2MEJSZ293NzJPQXRvcF9KNTBSZ3ZrMk4wWXJGU2ZCRmJjQk1vcEdJ?oc=5",
+        "publisher": "GameSpot",
+        "category": "Gaming",
+        "published": "2026-12-15T13:08:37+00:00",
         "lang": "en",
         "image": ""
       },
@@ -4022,18 +4286,6 @@
         "publisher": "Reuters",
         "category": "Business",
         "published": "2026-12-14T06:46:00+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "f9a2a2e4aa2a549326f1",
-        "title": "News in Bangladesh | Most Popular Newspaper in BD - Prothom Alo English",
-        "summary": "News in Bangladesh | Most Popular Newspaper in BD Prothom Alo English",
-        "content": "News in Bangladesh | Most Popular Newspaper in BD Prothom Alo English",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QbkhpbXE0RXgtcWp4aWpjSDd5b2I4T3F6MkI3cjBDTk9vSEZkVlMwNFZwbDVjbWFLX0I1N0lqdlNrZ3NWbkhncDZYMVM?oc=5",
-        "publisher": "Prothom Alo English",
-        "category": "Bangladesh",
-        "published": "2026-12-14T05:59:42+00:00",
         "lang": "en",
         "image": ""
       },
@@ -9066,6 +9318,18 @@
         "image": ""
       },
       {
+        "id": "38da9c978a45022bb8bc",
+        "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds - BBC",
+        "summary": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds BBC",
+        "content": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLWVBZVUk3bXJYRXducVljdnBOb29IMktfTlpvNWkxQTV2ajlvSjhaMkJJRHlCRjlCdTM0UzA2c1dSSXpIVVRWNDAxcEU0Z2JGa0tELWJnUmVjdnM?oc=5",
+        "publisher": "BBC",
+        "category": "Health",
+        "published": "2026-12-09T08:00:00+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
         "id": "7b39933a0e8c1b9a1057",
         "title": "Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position? - ESPN",
         "summary": "Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position? ESPN",
@@ -9194,18 +9458,6 @@
         "publisher": "The Daily Star",
         "category": "Bangladesh",
         "published": "2026-12-09T02:46:23+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "38da9c978a45022bb8bc",
-        "title": "CIA meddled in Havana syndrome inquiry, congressional panel finds - BBC",
-        "summary": "CIA meddled in Havana syndrome inquiry, congressional panel finds BBC",
-        "content": "CIA meddled in Havana syndrome inquiry, congressional panel finds BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLWVBZVUk3bXJYRXducVljdnBOb29IMktfTlpvNWkxQTV2ajlvSjhaMkJJRHlCRjlCdTM0UzA2c1dSSXpIVVRWNDAxcEU0Z2JGa0tELWJnUmVjdnM?oc=5",
-        "publisher": "BBC",
-        "category": "Health",
-        "published": "2026-12-09T02:01:04+00:00",
         "lang": "en",
         "image": ""
       },
@@ -11766,18 +12018,6 @@
         "image": ""
       },
       {
-        "id": "3976d8873fdf5bfcb2c2",
-        "title": "Entertainment & Arts - BBC",
-        "summary": "Entertainment & Arts BBC",
-        "content": "Entertainment & Arts BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIb2tGblBBcDNpYjVaZUZETDFfbWZpMFhOdHZMU3BuZ29OTFYzWXZFa3JFOVlsRC10UERRRXNpejNHUEdGOHFsTGZvY1NzMm13V25XZDloUTh5dw?oc=5",
-        "publisher": "BBC",
-        "category": "Entertainment",
-        "published": "2026-12-07T08:59:09+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
         "id": "ef5587b75cce8ac696da",
         "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival - Reuters",
         "summary": "India's SpiceJet auditors flag 'significant doubt' over airline's survival Reuters",
@@ -12482,6 +12722,18 @@
         "publisher": "Reuters",
         "category": "World News",
         "published": "2026-12-05T20:19:59+00:00",
+        "lang": "en",
+        "image": ""
+      },
+      {
+        "id": "f2ccabc7261e01c29b58",
+        "title": "v ICC World XI Cricket Team Records & Stats - Cricinfo",
+        "summary": "v ICC World XI Cricket Team Records & Stats Cricinfo",
+        "content": "v ICC World XI Cricket Team Records & Stats Cricinfo",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWxqckNnX2JtZG5meVZqamRpOEdmNU1MeW0wbkdPUzdGY1RuYzloU0FMYXJsVkFYa3dadktSdWdzeGxIdnNydUdHOWZOMjZ3RV9BdW5YTy1wMVpSM0R3eFkyZEZrcXpDbEJCTUxHYWZvVTk2T1JxbVhMUWlmcHdTRnZFMl9qU3pGSVp5Z2xnN3hYTmlTdnVYbUh1ZnUzT3RFTzY3RlR5bkdDNk5FWERVU0lERU5wbGpS?oc=5",
+        "publisher": "Cricinfo",
+        "category": "Cricket",
+        "published": "2026-12-05T20:12:17+00:00",
         "lang": "en",
         "image": ""
       },
@@ -14272,345 +14524,81 @@
         "published": "2026-12-04T00:53:00+00:00",
         "lang": "en",
         "image": ""
-      },
-      {
-        "id": "a349ff5fa101fc5fe6af",
-        "title": "Federal judge suspends part of Michigan ‘money out of politics’ law - AP News",
-        "summary": "Federal judge suspends part of Michigan ‘money out of politics’ law AP News",
-        "content": "Federal judge suspends part of Michigan ‘money out of politics’ law AP News",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXdTWlNqcFhrNjAwVktyc3NkdklBVXVPMHNUMFdYT2t2Z2xZOFBFNXRyV0w5UW91cUdIYkRoZ1RxU1hxMHhQYldxZzVpbE5sOUQ1eVdhbmRicC1FZmVKZ2VKY2VDaE9HU2RqV3dwTXFfQV90VTM2SW53X0RBMjlmYlBOM1o2SmlNODVuc1NCSF9LeWZaTU9nVVZZMXg?oc=5",
-        "publisher": "AP News",
-        "category": "Politics",
-        "published": "2026-12-04T00:11:00+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "74b0aa047261a72708b6",
-        "title": "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
-        "summary": "Wall Street ends mixed after US senators grill Nvidia CEO Reuters",
-        "content": "Wall Street ends mixed after US senators grill Nvidia CEO Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-        "publisher": "Reuters",
-        "category": "Markets & Finance",
-        "published": "2026-12-04T00:07:42+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "19df51874c748f18c1ef",
-        "title": "Trump Administration Scraps Biden-Era Guidance on AI Bias in Schools - Education Week",
-        "summary": "Trump Administration Scraps Biden-Era Guidance on AI Bias in Schools Education Week",
-        "content": "Trump Administration Scraps Biden-Era Guidance on AI Bias in Schools Education Week",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUF3X21VUVV1TV96dDJ5VU10X0FqRHA1eTNmeVVTalpSUGtTUXRFSXpIYnJ4NElEbHFqNkZrUDlicWhlSThYMzV5alFLbVJJLTc2UGJYSEhDRDZpQk9aN2RfRXRVdTJRTGdjalZhLWJDMlRUQXpsWnM0TUxCMmE0ZDdOMTI0cWRXLUtuM2UyWmw0N0NHTjdOTHVIaENxZWZCZHdrckw3M1JJUDBpQmVV?oc=5",
-        "publisher": "Education Week",
-        "category": "Education",
-        "published": "2026-12-04T00:01:53+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "96329310999800bf4f43",
-        "title": "Silicon Valley, is this your king? - The Verge",
-        "summary": "Silicon Valley, is this your king? The Verge",
-        "content": "Silicon Valley, is this your king? The Verge",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVpYYWZlblRmd2t1WlFCdEEyc040LW1iZ2xQYmE2Wms2T1J5VlAtbDFiM2JXTU9tOEI0WXlnanFYcWFLOElZZVBRdHdWX05WWUNRaU9rOWtyaWZaUE9iMlNvWXNaRVU2M2dKTVdBYUVGbjh4bzVRVks3UmdfTDhrbU13dVVVcW5uRFZaby1IUjVKNzhfNnUxbzN6cFF4RjAwNHhyMFRiTQ?oc=5",
-        "publisher": "The Verge",
-        "category": "Artificial Intelligence",
-        "published": "2026-12-03T23:15:00+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "7fbee61a7bd2c4c83973",
-        "title": "Rumors of the encryption AI apocalypse keep coming - The Verge",
-        "summary": "Rumors of the encryption AI apocalypse keep coming The Verge",
-        "content": "Rumors of the encryption AI apocalypse keep coming The Verge",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMk5vNmszQTlrTDh0RG9iMzEzeHpSd045NWJPYks3SGRudWhiZ0dRSXRnY0RZd1l5UTFCejB1Z3p5LVNtaEg3bFkyZmhNYXE5cld6czJYUlBiQkgyRTQwQW5id3RVQzZwRE1xODlCNkNFb3ZqSjVnOC12Slp6d1FQMDQxOS10Z29CZUc5NDhwc3p5UQ?oc=5",
-        "publisher": "The Verge",
-        "category": "Artificial Intelligence",
-        "published": "2026-12-03T22:59:14+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "356416d9eb0b3646c5eb",
-        "title": "Streaming Ratings: ‘The Body’ Doubles (Almost) in Second Week on Netflix - The Hollywood Reporter",
-        "summary": "Streaming Ratings: ‘The Body’ Doubles (Almost) in Second Week on Netflix The Hollywood Reporter",
-        "content": "Streaming Ratings: ‘The Body’ Doubles (Almost) in Second Week on Netflix The Hollywood Reporter",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0l3em14VDVYcEE5TFZkOExZV1JVMXpzS3p6U09fNmhjZDNPcEJleUZOMHRfSWF0amFTS01MUzBiQnlPamFxYVI3U09WMTlXTDdMT1F2NDJQZ05WTUJGSVcxckNhTW1DLS0wQV9zUHJRN2Z2ekxkSkdLdTBCUEVBcjVLWlZDcklmTzk2TXB2bC1Yb1E?oc=5",
-        "publisher": "The Hollywood Reporter",
-        "category": "Movies & TV",
-        "published": "2026-12-03T22:32:35+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "dfddbf73f3c0451861f2",
-        "title": "UK to Ban Ransom Payments & Mandate Incident Reporting - Dark Reading",
-        "summary": "UK to Ban Ransom Payments & Mandate Incident Reporting Dark Reading",
-        "content": "UK to Ban Ransom Payments & Mandate Incident Reporting Dark Reading",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFE3b2FMT0VCS1QyNi1mcmVUZDZaTE90eGllQWFwM013ek1kQk9McGRtNnBPVkZ4UUlWVTZtTFg2TUppSjVqYU15MTZralFVMjRveVRfd0tuQkF2TzF2aGVNZ3N0UjM0MFoyQUstV1FuVDBFSnN6YkVfNFE5UnBwc3pmdDNZQ3ZCc2x6SmFTZG5McTRIektRRjY2b2R1akZJZk15SA?oc=5",
-        "publisher": "Dark Reading",
-        "category": "Cybersecurity",
-        "published": "2026-12-03T21:42:17+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "e135aae68470a4648255",
-        "title": "Tech is on high alert over encryption threats—here’s what you need to know - Scientific American",
-        "summary": "Tech is on high alert over encryption threats—here’s what you need to know Scientific American",
-        "content": "Tech is on high alert over encryption threats—here’s what you need to know Scientific American",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkVoSnVFZnNMUlR2OGZZLXE3dlk3NGhNMy1YMmttWTczS2hQeDA2YjJ3em4zZm5NRE5XVVpiSDcwQTRXLUl1QnZNZFl4cExLMWNxZzk5bGFJOThsZjFGeDhaN1NxZXBzSnZzRTNyWEtOOEU1UDBiaHVWdWxYNzluZFh4QTI1OGFnNkZITzlVUVYwOVdwTTYtdTB1SGZOZ1lyY1FIWjgtOWtRckt6YWhmbEZ2NlUwR19X?oc=5",
-        "publisher": "Scientific American",
-        "category": "Science",
-        "published": "2026-12-03T21:38:00+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "c7d3d2a6a2a23b8aa493",
-        "title": "Twitch’s new CEO says gaming prepared him to become an executive - The Verge",
-        "summary": "Twitch’s new CEO says gaming prepared him to become an executive The Verge",
-        "content": "Twitch’s new CEO says gaming prepared him to become an executive The Verge",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUzMwUWpzT29XV0UyMWU0ZzRHMktkLWhXWnliOXZFWGltMF8teEhBUUtibXU3aWp0LTVGblloVzl0ak9oNU1LUXl3dmFfOF9qelpjWHRzV0NuMHJmRWZUeTZEdl9JSFRSMnc1UXoyMGh2NTF1RlQxdWZTdXRFMkluTA?oc=5",
-        "publisher": "The Verge",
-        "category": "Technology",
-        "published": "2026-12-03T21:33:10+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "957deaeec23dd1b6e290",
-        "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks. - MarketWatch",
-        "summary": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks. MarketWatch",
-        "content": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks. MarketWatch",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcHpOQldPXzdocVMwS2U0aDY2WWdYWUx0a2p3Tk1KMVVFX3p0b0MyNFFZdnE5a3JZWFNIUmJtX1FmT2I3UkxKMmZFM3lHeEt2OXk4dEV6NldwRXppbDRIQmp5Q1VUVkFIRnJCQ0ZEY0RjRFVHZTRQbG5nNFNxclRUSUwtOVFNUHZZSmFUMW1ISWFLWTAydjAycEVSX1VVc3FicTRoSUFHb2JNS2FHQVdfS1I1c0N4azZMaldoc0VoMU9SaUd4N3ZZ?oc=5",
-        "publisher": "MarketWatch",
-        "category": "Markets & Finance",
-        "published": "2026-12-03T21:29:00+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "0d74041f01fb2a10fde6",
-        "title": "The big November jobs report will be released Friday. Here's what to expect - CNBC",
-        "summary": "The big November jobs report will be released Friday. Here's what to expect CNBC",
-        "content": "The big November jobs report will be released Friday. Here's what to expect CNBC",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qNDhEMlZXc2hVcVRwTTE4SS1TZUV3VHNXOHh5QVFJOGh1MVE3aHloOXFLclk0QThOOEhoZ09MQ0xYWDBGMk1pUll1Smp5SFZPTG9ZYWdubE5zZTVRbGR2M1liWmFBV1BpV293ZVZvS0Fsa0lsVXpUR0lTTEFsMUHSAYQBQVVfeXFMTzdxRmhDUzI2M1g4OXhDM1VuWWJib1k3ejBGZ1d4TTEwcGhIWndJNWpXMndZYWVZcFYxWG1SZnRBM3BDU0lTZDZrNDhTQmo4b05kR3Z3eEtZRmREVFBuZ19VT2N5WEFRenc1dTE3S1pxb3hvYmI3a09jS21jeGdIUDczYl9X?oc=5",
-        "publisher": "CNBC",
-        "category": "Economy",
-        "published": "2026-12-03T21:28:10+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "d62cdc22e7f1b6bf8c48",
-        "title": "'They're Getting Quite Forceful About It' – Nintendo Reportedly Pushing Developers to Use Game Key Cards - IGN",
-        "summary": "'They're Getting Quite Forceful About It' – Nintendo Reportedly Pushing Developers to Use Game Key Cards IGN",
-        "content": "'They're Getting Quite Forceful About It' – Nintendo Reportedly Pushing Developers to Use Game Key Cards IGN",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0hXZDl2bU4zNG4zdWZjLUwwS3dpN25ySGttT01BSlVXam1kenlRUUl6V0UxWHZ3ZG1UQW51M1FDUjBFNU9xWnpWalVWb0tHTTh4TW9zYlJLZGhlN19mSmFNbzZKZ1hHUWE4WVJaeFN2MHRJN19TTUdPMmwxR293cXpENEI4LWxQYnJLZ1N1STVpcmc4dTB3?oc=5",
-        "publisher": "IGN",
-        "category": "Gaming",
-        "published": "2026-12-03T21:26:15+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "ea237e9d5449f40de2d0",
-        "title": "What We Missed: 1Password Breached Via GitHub Account - Dark Reading",
-        "summary": "What We Missed: 1Password Breached Via GitHub Account Dark Reading",
-        "content": "What We Missed: 1Password Breached Via GitHub Account Dark Reading",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWlpQ2kxRDVDczV5SDlMbTNzbFB6TDFENEFoc2NHZHh2dmpWZ0lBZWZlN1RNWkdpajExN05QWnhnWm1NR25qT0ExbnNpZ2ZjaThsVEdTUFVVN21Sc2VIVzBVX2V6M3IzT2pmRThJMlZLR1d0aHVGYUFsbU05T2ZicWt5MG9RazRkcmVMOXJ0WVNXS3pRbzdKUDl1aGZmclgxelN4aGxIcjJKSWs?oc=5",
-        "publisher": "Dark Reading",
-        "category": "Cybersecurity",
-        "published": "2026-12-03T21:10:27+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "9aed263f88138f12a9d7",
-        "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise - Bloomberg.com",
-        "summary": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise Bloomberg.com",
-        "content": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
-        "publisher": "Bloomberg.com",
-        "category": "Business",
-        "published": "2026-12-03T21:06:05+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "530227212f7b52fdfae0",
-        "title": "The curious cargo of Pleistocene mariners - Science | AAAS",
-        "summary": "The curious cargo of Pleistocene mariners Science | AAAS",
-        "content": "The curious cargo of Pleistocene mariners Science | AAAS",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmQkNCamEwMHltQ1A0dmJteGlSeXNmTzFTaXpLbU9ORm9Yb2tSZ3hUZ2FsbElrcjJrcW9FU1BfcUVIX1ZrV2MzM0x3cFBHODJmVzBQVFY5X3ZhZjlUOUxHUw?oc=5",
-        "publisher": "Science | AAAS",
-        "category": "Science",
-        "published": "2026-12-03T21:02:53+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "657eeec9703c6b0f3688",
-        "title": "GameStop's Massive and Controversial Game Informer Auction Bids Exceed $100 Million - IGN",
-        "summary": "GameStop's Massive and Controversial Game Informer Auction Bids Exceed $100 Million IGN",
-        "content": "GameStop's Massive and Controversial Game Informer Auction Bids Exceed $100 Million IGN",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSGhWd1pOVFlOamZUeHI2aHBqdm5lbkpRLVVQVnBnTC0xQ2hraFBiNlN4MF9UNllNcUJtZEQ1aGM3QW1ENkUyN1ZXRXdXQzBYQ1ZOdS0xM1RpTUk2UGptbWZUWjBoNEZBY09jemZIY3VERGxmcEhEVFRfUzBUdnJCSWRyUWxVcDFWdEJvbUI0RUtnNFkzSVlfci04QkF5N0R2OUhzMnpvWTVYRjhIZVBucXFuS0hCRWpMTDZ1enlGN3lnZF91NHN1Z0w2SVZqYjJIMGQxZ3Znb0h0Snc?oc=5",
-        "publisher": "IGN",
-        "category": "Gaming",
-        "published": "2026-12-03T20:57:33+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "2f8a9efdfc7dc06eab59",
-        "title": "Why David Jason has addressed online rumours - BBC",
-        "summary": "Why David Jason has addressed online rumours BBC",
-        "content": "Why David Jason has addressed online rumours BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JSmM3TWpfWTRsQ1VhNlBHMVBlaF9lLUJlMldHRXYwcVBsOUN1dTVQV2NWRGk2Y20zNm1hZkhORFJQVkV0ZnVJdGRnZDhGaVNCaVBYQ080TmU?oc=5",
-        "publisher": "BBC",
-        "category": "Entertainment",
-        "published": "2026-12-03T20:36:58+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "899ebd6f93f2782ca04b",
-        "title": "US-backed peacekeeping force to enter Gaza within 60 days, commander says - Reuters",
-        "summary": "US-backed peacekeeping force to enter Gaza within 60 days, commander says Reuters",
-        "content": "US-backed peacekeeping force to enter Gaza within 60 days, commander says Reuters",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkRGQUFwSFJNS0t2Z3poUy1MVmx6ZjdlaUlxUFBkdzRCX2owSFZ4SUlpVTBNcERNUi1JUHFWaU5oTkNzT0lFT1RRQXEwZkNTcmR1LUtmeXZZb1JVUkZnb3hTNkIzYTBFekZnTlNXODZDZklQcldpQ0NoeE9USWEzM3RpTjMwajM2Z2FXTFJxRi0yZW1aZm1GRGJvd2EtZ3VRbDlQd2hvTWhyMnZVSmQ2RQ?oc=5",
-        "publisher": "Reuters",
-        "category": "World News",
-        "published": "2026-12-03T20:24:44+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "0d84d97983e4655ef6db",
-        "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them - CNBC",
-        "summary": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them CNBC",
-        "content": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them CNBC",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEVvMDUtQTBzSW1saVNiVDlaOExRY3AyaGphRldlZ3BRamRHX3g5U0tvNFlOMC1vOGw3WTAwLU01RUNKODdPMWtHNXIzZWRURVBDZkpJUXNLeGNFTGtfVnI1NnFoS2swWkhvRlhEZlhTMXhrNjFTREVYS0h3QUwtWVpTNNIBiAFBVV95cUxOdGl0cXRaZ0MyaHVCZUJ0V2FVZGRZd0RGdlVNSjZOVHBfcTVBRlJRNVFFTWctRFhudTNyczlFcG53S21WRUU5SkkzNktodUJsaVhtXzBxSGhKUk1STXJwaGRkRXBsT1dLamdlNDFHWklTNlltNHRfVVNtODQwaFcyWEV1NS03Mkkt?oc=5",
-        "publisher": "CNBC",
-        "category": "Business",
-        "published": "2026-12-03T20:08:54+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "9bf28995766b29545503",
-        "title": "Nvidia ransomed again, crew claims execs didn’t care - The Register",
-        "summary": "Nvidia ransomed again, crew claims execs didn’t care The Register",
-        "content": "Nvidia ransomed again, crew claims execs didn’t care The Register",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1FMaUgyanNjOEF3REE2VkRoa3ozM3Y3ckEtYlBCb1Q4UEZ1eEVKcUc5ZzZ6MlFfZFZ0empISG9DQUR1Z0t5M1NaQk9oQTl5aDRNQnlocGdhTG1vR29zNkFUcHlyTGhuM0JEYlpQaGgyVVRsSDNzdThPbmVaaG5nakRPa3h2RDFlVGV0cDlaaW9tWlJaZ0hKd3V3ckhLUzF4Wk9zZnpiZkt6X1MwUFE?oc=5",
-        "publisher": "The Register",
-        "category": "Cybersecurity",
-        "published": "2026-12-03T20:07:51+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "768927358b8d3891e2e5",
-        "title": "Mulder, Bracewell among 41 new additions to IPL 2027 auction list - Cricbuzz",
-        "summary": "Mulder, Bracewell among 41 new additions to IPL 2027 auction list Cricbuzz",
-        "content": "Mulder, Bracewell among 41 new additions to IPL 2027 auction list Cricbuzz",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVDF4b3NHSVZVbFpUaFBQVkJ4R1lJZzdteTFjbFpnUFFhX1lwbDB3Vkphc0JvVUF0UjA5R2ZJZGMtUzdJLWJ4OExiYmI2dlY4UmtsamNtbmZPa245YnRsc2FOWVVLVXpHMF9UekNtMHp6dDNrWE1XZjRwTkdWMURaVWtCOF8ySlhSNEtmSzZtVWNsbnB5TXpVWXJPNUttSVA5Z1hkMFN5NmtGNFdQNWtQaHR6LTBSaG9oY1RTZDJ2QVN1eVZabGtwUkE3X00tQQ?oc=5",
-        "publisher": "Cricbuzz",
-        "category": "Cricket",
-        "published": "2026-12-03T20:05:56+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "8061b62901109c8168fb",
-        "title": "AFI Names Top Films, TV of 2026: ‘Disclosure Day,’ ‘Cupertino’ ‘Cliff Booth’ Among Picks - The Hollywood Reporter",
-        "summary": "AFI Names Top Films, TV of 2026: ‘Disclosure Day,’ ‘Cupertino’ ‘Cliff Booth’ Among Picks The Hollywood Reporter",
-        "content": "AFI Names Top Films, TV of 2026: ‘Disclosure Day,’ ‘Cupertino’ ‘Cliff Booth’ Among Picks The Hollywood Reporter",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2pzWWRzbHI3cW5US0NXX1V2SHRHT0xpZEpVdnhkdnFuUVFFekh4cHRnQ18tdGdveXVFTzBveFhnQlRHSG1JRC01WFhIeHNBeWlIYW5NRXZmbzYwNUV0M0hKdUVablJ2aDVrLUxjeWpCenA1cWdSZmRhU20ycTdaUUI4UHJkMk1veFA0Y0V6ZTczMEFNaURQNGhCU1dvRHBoa0E?oc=5",
-        "publisher": "The Hollywood Reporter",
-        "category": "Movies & TV",
-        "published": "2026-12-03T20:02:49+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "3a7f367890196eccd3d7",
-        "title": "AFI Awards TV Top 10: ‘The Pitt’, ‘Widow’s Bay’ & ‘DTF St. Louis’ Among Honorees - Deadline",
-        "summary": "AFI Awards TV Top 10: ‘The Pitt’, ‘Widow’s Bay’ & ‘DTF St. Louis’ Among Honorees Deadline",
-        "content": "AFI Awards TV Top 10: ‘The Pitt’, ‘Widow’s Bay’ & ‘DTF St. Louis’ Among Honorees Deadline",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QcUhQSTNWRW5rX2hpXzh5eDRGNHFoVE5EeUp3MGEzVmtvb1QtTXZwbXYxd1F5Y0UwMzJwaFJHVXN3bkhnbEtGUXBGQm11bE96Z0JhTWtMTFhjNHBaOVRxcE5PbnVvUHhQd0dkM1c5VUV2dlA1?oc=5",
-        "publisher": "Deadline",
-        "category": "Movies & TV",
-        "published": "2026-12-03T20:00:00+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "aff4a57cfcad7052666c",
-        "title": "AFI Awards Top 10 Films Of 2026 List - Deadline",
-        "summary": "AFI Awards Top 10 Films Of 2026 List Deadline",
-        "content": "AFI Awards Top 10 Films Of 2026 List Deadline",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fRTZBOGoxcHNuMGcyeTJxVFhmZ3I1VVIwRHBac1lkLV80VVgtc2d3WWhtODljMnlsUGgtTEg2VGFCUHhTMk5VV2V5Z1FVbHhYZWFWSHZhclBKeW5UMzJaTHQ2RTY0ZG5DZUNwb2YzdWpJSzNUZVRZRA?oc=5",
-        "publisher": "Deadline",
-        "category": "Movies & TV",
-        "published": "2026-12-03T20:00:00+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "44b947bc100c08d54d64",
-        "title": "The persistence of memory in health AI - Science | AAAS",
-        "summary": "The persistence of memory in health AI Science | AAAS",
-        "content": "The persistence of memory in health AI Science | AAAS",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPbjFrZERNRUhqR3lOOXRRTkluNmlyMk9tYk5YMi1EWGdXRmZuWEN6MjhHMWw4aXYtcG50eUQtTndxek5lWG01Ql9KOHBDRXJKUE5fSzN3Q0xFR3VCMTdkTQ?oc=5",
-        "publisher": "Science | AAAS",
-        "category": "Science",
-        "published": "2026-12-03T19:55:32+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "bfa21838d9267fa1adc7",
-        "title": "‘Garfield’ Sets Premiere With ’11 Days of Catmas’ Holiday Teaser (TV News Roundup) - Variety",
-        "summary": "‘Garfield’ Sets Premiere With ’11 Days of Catmas’ Holiday Teaser (TV News Roundup) Variety",
-        "content": "‘Garfield’ Sets Premiere With ’11 Days of Catmas’ Holiday Teaser (TV News Roundup) Variety",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRklPTDdRMl9LODVHVk5OWkRzdm1yNWpoaDd3UjRhZDNpejAwV0w2UWtCamNhWDVDUjdwd0hOWUVoUXVZa3JRX29jbjBVYzVRdHhUSzMzQXZOX0lRZUJlM29SM0RnaUJFZUhwMlVuMVE0ci12MVRXa3JGSEFoajhMag?oc=5",
-        "publisher": "Variety",
-        "category": "Movies & TV",
-        "published": "2026-12-03T19:54:00+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "eb415760104de117f077",
-        "title": "Ukraine’s robot missions and Russian war casualties both reach record highs - Ars Technica",
-        "summary": "Ukraine’s robot missions and Russian war casualties both reach record highs Ars Technica",
-        "content": "Ukraine’s robot missions and Russian war casualties both reach record highs Ars Technica",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFVQcUROZUF4RTFVTHFncUJ2eXBGOU1MenFJY0dUVXlBYWxLYlU4cXZGQnRkNXBlWndpaUYySmJjVXFFc2I1bmpPS0Fzbll6bHExM2pUYXQ3X3FHcC1Cem92YkFPWGlxUUF6UWoxY0JzRDVhMElVUExZc2NYV2k2LVcxOC1qYkRpWDhVSHVtZEt2SHdGVWM3S0pjdXd3azhhTHFNYUlHUmtmZzBNbC1PUEVsMFhHZw?oc=5",
-        "publisher": "Ars Technica",
-        "category": "Technology",
-        "published": "2026-12-03T19:50:34+00:00",
-        "lang": "en",
-        "image": ""
-      },
-      {
-        "id": "92382c4b592a9cda0dbd",
-        "title": "Ancient islanders ferried wallabies across the open sea - Science | AAAS",
-        "summary": "Ancient islanders ferried wallabies across the open sea Science | AAAS",
-        "content": "Ancient islanders ferried wallabies across the open sea Science | AAAS",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVUtbm43TU1nQUc3SXAxNjRpRkZPWVNidElkU3RUUjhaS1dhY3NraGRZYW1qaHdOT1duSGhvaGl2cERGWGxOc1VNVkx6WXNjWmlpcVBvcXRsQ25OOTRUaDlTZGIyZnZVNk1jZ1pGbzF5dmNVRXI1SnRrZG5ZOUdHLUpEYzQwRTB6RzBKdzBDYTh6M2pxWXc?oc=5",
-        "publisher": "Science | AAAS",
-        "category": "Science",
-        "published": "2026-12-03T19:50:00+00:00",
-        "lang": "en",
-        "image": ""
       }
     ],
     "bn": [
+      {
+        "id": "ef78a7899f30f23bb696",
+        "title": "৫ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর - দ্য ডেইলি স্টার বাংলা",
+        "summary": "৫ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর দ্য ডেইলি স্টার বাংলা",
+        "content": "৫ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর দ্য ডেইলি স্টার বাংলা",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OZkhvYzN2QmNfbG9vSlVoWmxVSGtxZ3Z4X1JFUXlvN0hYZmpXMFdOcWlmTWFwcjVGZG95a3VYcWtsdUFEMS1hVjVfdHRONV9hZ2YzSEFHU2pHSTdtbEpBZGZzbmtZdnBQb1E3TQ?oc=5",
+        "publisher": "দ্য ডেইলি স্টার বাংলা",
+        "category": "Environment & Climate",
+        "published": "2026-12-18T00:31:37+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "1e30d9f74126e4adcbce",
+        "title": "ভিনদেশি কবি-হৃদয়ে বাংলাদেশের মুক্তিযুদ্ধ - দ্য ডেইলি স্টার বাংলা",
+        "summary": "ভিনদেশি কবি-হৃদয়ে বাংলাদেশের মুক্তিযুদ্ধ দ্য ডেইলি স্টার বাংলা",
+        "content": "ভিনদেশি কবি-হৃদয়ে বাংলাদেশের মুক্তিযুদ্ধ দ্য ডেইলি স্টার বাংলা",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTnRUd0FfTXRIOEswbmRNczFsX0NmVFlPdkdTbVJmWHpneGZ5SE1QOUVBaHREUWU1aUFnN0ZQeFNaV0VNUnpmVm5DTUV0TWlydGJsVHZRN2IzQjBGUzNBemFUX2l4aUU2TWc?oc=5",
+        "publisher": "দ্য ডেইলি স্টার বাংলা",
+        "category": "Economy",
+        "published": "2026-12-17T23:57:43+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "14d5cd9af127e64c963f",
+        "title": "বাংলাদেশের অগ্রযাত্রায় নতুন অধ্যায়: চালু হলো তৃতীয় টার্মিনাল - বাংলার আলো নিউজ",
+        "summary": "বাংলাদেশের অগ্রযাত্রায় নতুন অধ্যায়: চালু হলো তৃতীয় টার্মিনাল বাংলার আলো নিউজ",
+        "content": "বাংলাদেশের অগ্রযাত্রায় নতুন অধ্যায়: চালু হলো তৃতীয় টার্মিনাল বাংলার আলো নিউজ",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aTXFLX2dSRDJkZ3dZSWJiTWY4dklGaVIyRTdERTVoOUJwbGlPcDdnQ3pWOHBTUURjZzhaNGdYa2xERDlIWWN3a0lzTWlMMkZ5NWJ6Mg?oc=5",
+        "publisher": "বাংলার আলো নিউজ",
+        "category": "Bangladesh",
+        "published": "2026-12-17T21:44:08+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "93f65d6229cf13b5a465",
+        "title": "বিসিবি পরিচালককে পদত্যাগের নির্দেশ - Jagonews24",
+        "summary": "বিসিবি পরিচালককে পদত্যাগের নির্দেশ Jagonews24",
+        "content": "বিসিবি পরিচালককে পদত্যাগের নির্দেশ Jagonews24",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OWlduZl9uLXNoVEpUMlI3dDBoSFRnaU1DdzBHNmFuSnhSWWRwMVIwVDdwb2RRakRRME8yTk1rUENkeVlKZGxwVGtNWTNYaFVlX0xCYWtDaU1QdUtYNnBSU0ROYw?oc=5",
+        "publisher": "Jagonews24",
+        "category": "Sports",
+        "published": "2026-12-17T20:27:20+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "da54812eee1a773d1983",
+        "title": "নতুন বাণিজ্য চুক্তির সমীকরণে যুক্তরাষ্ট্রের বাজারে কঠিন চাপে দেশের রপ্তানি খাত - বাংলার আলো নিউজ",
+        "summary": "নতুন বাণিজ্য চুক্তির সমীকরণে যুক্তরাষ্ট্রের বাজারে কঠিন চাপে দেশের রপ্তানি খাত বাংলার আলো নিউজ",
+        "content": "নতুন বাণিজ্য চুক্তির সমীকরণে যুক্তরাষ্ট্রের বাজারে কঠিন চাপে দেশের রপ্তানি খাত বাংলার আলো নিউজ",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sQ1FpREE5cHRLQThVdW9CZjNaV3Q3elk1WnNNTFUwTjN2U2Y1cFAtRUpYZWJoZkdPM1VhcnViTVVOWmJNTGx5SEtrWTI2QzV5SkpvVQ?oc=5",
+        "publisher": "বাংলার আলো নিউজ",
+        "category": "Bangladesh",
+        "published": "2026-12-17T20:13:42+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "e28a42939c9995e74f04",
+        "title": "স্থানীয় সরকার নির্বাচনে সহিংসতার আশঙ্কা - Shomoyer Alo",
+        "summary": "স্থানীয় সরকার নির্বাচনে সহিংসতার আশঙ্কা Shomoyer Alo",
+        "content": "স্থানীয় সরকার নির্বাচনে সহিংসতার আশঙ্কা Shomoyer Alo",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nNkJpVGxFMmxzZDZmSU5QdTFKd0hKb0czZGFmOU5NUVQyaUdMMmFlazRFdm43eDBvaXlmRGdHZEJUcFV0YnNjTXQ5cjlUOWlB?oc=5",
+        "publisher": "Shomoyer Alo",
+        "category": "Politics",
+        "published": "2026-12-17T19:54:41+00:00",
+        "lang": "bn",
+        "image": ""
+      },
       {
         "id": "f3bdaf52635f1c25fac5",
         "title": "২০২৭ এশিয়া কাপে ভারতের খেলা নিয়ে জল্পনা উড়িয়ে আশাবাদী বিসিবি প্রেসিডেন্ট তামিম - Aaro Ananda",
@@ -14624,6 +14612,18 @@
         "image": ""
       },
       {
+        "id": "251299d175e44e29cac8",
+        "title": "ফ্র্যাঞ্চাইজি ক্রিকেটে নতুন বাস্তবতা - দেশ রূপান্তর",
+        "summary": "ফ্র্যাঞ্চাইজি ক্রিকেটে নতুন বাস্তবতা দেশ রূপান্তর",
+        "content": "ফ্র্যাঞ্চাইজি ক্রিকেটে নতুন বাস্তবতা দেশ রূপান্তর",
+        "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOaE5aRGNjNHVpUjFsaUFVNWpUeHJFRk9fMWtZUUhncmRnYnlkTjhUcmJpZWlyZnhaQWQwMkVCWHFWSGd6UmFVOWlKTmpIaHdkdWRpU216VHFuRW01U3NZanlOc1lTaEE0Yk55ZmFiMVptcnUzdlFwU1hwbWItVDRRTmc4YnZVM3RPU0ZxSEdOLVB4bThfV1JrSHlVNFR3blZiYkFNaUoxc0NFTWZhekFadE0ya1hSZnBOOUw2QVkzal9XTGxmNXpjajVFQ0phY1gxMGEzNWRXZU9mVGtZTWpoNVNMWkZiZHgybV9BVkNGc1NoVWhNQjFNbk5xYWpJY2FTWUtVTWNWcUNRLTBtajFiNVJySEp2OUVQekR2TWxrM1dpYkxFZDJCbkNCMDNyTHBGVkNyVF9kUzFBOEcySnpMYXNPTFQ5QlA2ZEVKckVtVXRGVm4wa25LVUlYVmtjR1J6MGZLdm00U2pPZURCWHRKSWdOeGlJUU9HNGxRYXpRakwzNTBZSjZOVE5uQUVzMWFvTFZ4VV9aTUxTQWpvdk5hN1dCdGZubDlVRmYyX2w0MUlBUWd6Wk5ETVdXU0k5S01kNV9KU2lPbjZWWHAtM0hPQUxLRjYzMkdfOHZDUdIB4gNBVV95cUxOZUNMSE5xSGFmaXVjT1hMUzJtN1RkTm5VbXZWcG1HNWpTZTNwWlI5RWhLN3BnTS1UY3RaNFNSVTFnYUVSck1odTBQempOX3VBaFloM3I3NlI4Tk1sZ2M1enozTkVWVjZ0YWxzTHRNVnNrOFlkR2poR3JvU1I2SmQxVm02ZmZiUkFlX3hQTl9HWEtQZUtSWWl1dVRIUlBrbU51WFR3S3NNaGMxRzN1bkRSaHF0QkdQMU9hMllJd044T2I0TVhKa09zYWRqSnJYYnJlelRpakxpazVGVHFuU1pCTFg3a1FKNk5vSmVmRjNWWnpGWWdHNHlsTXdrY0MtWExFNlc2RWtxQ25OMlFBWEhsaE5rY29Lem5qY2M5eDBjc1JQWkJDc1ZmSUNRYjdUSXpoUDdfX3VyQmc3cG50MGJlYkJTQUxfTVZVSjhoazhBbUNBMTItVlRHSmR5NElraWpKOEpFSTNBV2xPajF3ZzFWM25CX0d0dmhUaS1ubURZMloxS3FrUUE3QXpDcENIdXp6ZXljc3BSUER4ekttNUtxREtLQmFvQVZFNEFuMkoxc3dmWmdJRmRNcm5waHdxaU1LQXEzeGJJUXFOWFVWVS14VkE2aFNoX1dvZm9ORWhjd1FaQQ?oc=5",
+        "publisher": "দেশ রূপান্তর",
+        "category": "Bangladesh",
+        "published": "2026-12-17T18:32:16+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "5ef73b90de2f53b0d559",
         "title": "৩ ক্যাটাগরিতে সিআইপি হলেন ৮৭ প্রবাসী, কোন দেশের কতজন - দ্য ডেইলি স্টার বাংলা",
         "summary": "৩ ক্যাটাগরিতে সিআইপি হলেন ৮৭ প্রবাসী, কোন দেশের কতজন দ্য ডেইলি স্টার বাংলা",
@@ -14632,6 +14632,30 @@
         "publisher": "দ্য ডেইলি স্টার বাংলা",
         "category": "Business",
         "published": "2026-12-17T17:27:34+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "8b44632d57b5718b7ec5",
+        "title": "প্রতিবন্ধীবান্ধব নির্বাচনী ব্যবস্থা নিশ্চিতের প্রতিশ্রুতি সংসদ সদস্যদের - কালের কণ্ঠ",
+        "summary": "প্রতিবন্ধীবান্ধব নির্বাচনী ব্যবস্থা নিশ্চিতের প্রতিশ্রুতি সংসদ সদস্যদের কালের কণ্ঠ",
+        "content": "প্রতিবন্ধীবান্ধব নির্বাচনী ব্যবস্থা নিশ্চিতের প্রতিশ্রুতি সংসদ সদস্যদের কালের কণ্ঠ",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QcXBkSDJVakRoLVNhcnU0bE1RLVhyTnNncmdrUnpMSmFWQlh5R1ctVnNFYWNBMGlSM0N0dEtYbWZTd0JXd1o5YVdiazZ6ZTR4NHJyQlA4VXFHQlBJR3dOX1BaeUpLQi1EOFZuR0c3UQ?oc=5",
+        "publisher": "কালের কণ্ঠ",
+        "category": "Politics",
+        "published": "2026-12-17T17:19:13+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "e896d1d409e0bb107998",
+        "title": "গাজীপুরে পেপার মিলে ৮ হাজার কেজি সরকারি নতুন বই জব্দ - Somoy News",
+        "summary": "গাজীপুরে পেপার মিলে ৮ হাজার কেজি সরকারি নতুন বই জব্দ Somoy News",
+        "content": "গাজীপুরে পেপার মিলে ৮ হাজার কেজি সরকারি নতুন বই জব্দ Somoy News",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yTWVQeERhc3RXdkJBY1o4Mlltcnp2eUoyay1Db3Z3Rm4zdXJXWGxZa1BNZ2hWUFhkRjRhbmF1Nld5bFJCRVV5ZFZsN2pxbHBVbWFfM2JwX05yb0xBcWJRUWtyZw?oc=5",
+        "publisher": "Somoy News",
+        "category": "Bangladesh",
+        "published": "2026-12-17T17:13:16+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -14720,6 +14744,18 @@
         "image": ""
       },
       {
+        "id": "e3d1203c9a4d3a532802",
+        "title": "গঙ্গা চুক্তি না হলে ভারতেরও ক্ষতি হবে: পানিসম্পদমন্ত্রী - Jamuna Television",
+        "summary": "গঙ্গা চুক্তি না হলে ভারতেরও ক্ষতি হবে: পানিসম্পদমন্ত্রী Jamuna Television",
+        "content": "গঙ্গা চুক্তি না হলে ভারতেরও ক্ষতি হবে: পানিসম্পদমন্ত্রী Jamuna Television",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04dGwyUVlsS29uVUJGdDJoTHlnaF9RUUVfLUluTl9OR3U0Z214U0Q3MWctVTdGMTlkVFdaYV9WcktseElqanl6UGxOaG5Ga29ETzY1MVZR?oc=5",
+        "publisher": "Jamuna Television",
+        "category": "Bangladesh",
+        "published": "2026-12-17T15:06:10+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "605f22876e8db56b8340",
         "title": "আ. লীগের অধ্যায় শেষ, বেদের মেয়ে জোছনা আর বাংলাদেশে আসবে না: হাসনাত - Risingbd.com",
         "summary": "আ. লীগের অধ্যায় শেষ, বেদের মেয়ে জোছনা আর বাংলাদেশে আসবে না: হাসনাত Risingbd.com",
@@ -14788,6 +14824,30 @@
         "publisher": "bdnews24.com",
         "category": "Sports",
         "published": "2026-12-17T14:21:00+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "02c19bade1030d589a12",
+        "title": "নিশ্ছিদ্র নিরাপত্তা নিশ্চিতে তৃতীয় টার্মিনালে থাকছে যেসব সুবিধা - Jamuna Television",
+        "summary": "নিশ্ছিদ্র নিরাপত্তা নিশ্চিতে তৃতীয় টার্মিনালে থাকছে যেসব সুবিধা Jamuna Television",
+        "content": "নিশ্ছিদ্র নিরাপত্তা নিশ্চিতে তৃতীয় টার্মিনালে থাকছে যেসব সুবিধা Jamuna Television",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84MjBqRGVQSkZIOVVlXzI2RXBJMERYS0hCSW5HVi1FZC04VUZ6WEhHcHUtR3RNb3pSYmhNdnRCZmxHcUNTZTFYUE9qd2c0UQ?oc=5",
+        "publisher": "Jamuna Television",
+        "category": "Bangladesh",
+        "published": "2026-12-17T14:20:11+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "8f3bb3309bedf7781b71",
+        "title": "থার্ড টার্মিনাল বাংলাদেশ-জাপান সহযোগিতার নতুন অধ্যায়: বিমানমন্ত্রী :: এটিএন নিউজ - ATN News",
+        "summary": "থার্ড টার্মিনাল বাংলাদেশ-জাপান সহযোগিতার নতুন অধ্যায়: বিমানমন্ত্রী :: এটিএন নিউজ ATN News",
+        "content": "থার্ড টার্মিনাল বাংলাদেশ-জাপান সহযোগিতার নতুন অধ্যায়: বিমানমন্ত্রী :: এটিএন নিউজ ATN News",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCc1kzNm1SX0Z0cFB5b1lCbm12aTV2cjRrU1FCcFF6cFI3YklwQVFzLXNVSlpIcmJOSElyaDRyXzEyenk4WE5hQktydmNrUzJv?oc=5",
+        "publisher": "ATN News",
+        "category": "Bangladesh",
+        "published": "2026-12-17T14:12:19+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -14912,14 +14972,14 @@
         "image": ""
       },
       {
-        "id": "1e30d9f74126e4adcbce",
-        "title": "ভিনদেশি কবি-হৃদয়ে বাংলাদেশের মুক্তিযুদ্ধ - দ্য ডেইলি স্টার বাংলা",
-        "summary": "ভিনদেশি কবি-হৃদয়ে বাংলাদেশের মুক্তিযুদ্ধ দ্য ডেইলি স্টার বাংলা",
-        "content": "ভিনদেশি কবি-হৃদয়ে বাংলাদেশের মুক্তিযুদ্ধ দ্য ডেইলি স্টার বাংলা",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTnRUd0FfTXRIOEswbmRNczFsX0NmVFlPdkdTbVJmWHpneGZ5SE1QOUVBaHREUWU1aUFnN0ZQeFNaV0VNUnpmVm5DTUV0TWlydGJsVHZRN2IzQjBGUzNBemFUX2l4aUU2TWc?oc=5",
-        "publisher": "দ্য ডেইলি স্টার বাংলা",
-        "category": "Economy",
-        "published": "2026-12-17T11:57:41+00:00",
+        "id": "7c741d764136cbcbe2f9",
+        "title": "বিদেশে কর্মরত সরকারি কর্মকর্তা-কর্মচারীদের দেশে ফেরা নিয়ে নতুন সিদ্ধান্ত - কালের কণ্ঠ",
+        "summary": "বিদেশে কর্মরত সরকারি কর্মকর্তা-কর্মচারীদের দেশে ফেরা নিয়ে নতুন সিদ্ধান্ত কালের কণ্ঠ",
+        "content": "বিদেশে কর্মরত সরকারি কর্মকর্তা-কর্মচারীদের দেশে ফেরা নিয়ে নতুন সিদ্ধান্ত কালের কণ্ঠ",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByU0JwM2tlRWEwc1dBMm81OUJCeEozcGFCUk1qaUlnUm9PUENQSC03aXJBaG1CVEJtWjBmOHZlRlFvYUk4dHlEbktxTVRIMHdXMUFRTVZDZG02VDZKNXFTaFctcW9KR1puU2Y4RnhyQQ?oc=5",
+        "publisher": "কালের কণ্ঠ",
+        "category": "Politics",
+        "published": "2026-12-17T12:02:07+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -15128,6 +15188,18 @@
         "image": ""
       },
       {
+        "id": "b4ff3182b5fdc11315c6",
+        "title": "দেশে মাথাপিছু ব্যাংকঋণ ১ লাখ ৪ হাজার টাকা: গভর্নর - Banglanews24",
+        "summary": "দেশে মাথাপিছু ব্যাংকঋণ ১ লাখ ৪ হাজার টাকা: গভর্নর Banglanews24",
+        "content": "দেশে মাথাপিছু ব্যাংকঋণ ১ লাখ ৪ হাজার টাকা: গভর্নর Banglanews24",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtQmZQdldxdzloMFZ1S2JzTl9CaFAzMlJlb2dTT3JQel9nUzh6LXVOeFpZVUY4bnNud2JtR2ppNkVpTUlpbERpRmNud2xKeFlDR1JCN2RJdnd4aHdzQndWcGhMQkN1NjFL?oc=5",
+        "publisher": "Banglanews24",
+        "category": "Entertainment",
+        "published": "2026-12-17T10:07:21+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "c2d2d1e907c775118b26",
         "title": "দলনিরপেক্ষ না হলে স্থানীয় সরকার নির্বাচনে দেশে ভয়াবহ সহিংসতার আশঙ্কা সুজনের - প্রথম আলো",
         "summary": "দলনিরপেক্ষ না হলে স্থানীয় সরকার নির্বাচনে দেশে ভয়াবহ সহিংসতার আশঙ্কা সুজনের প্রথম আলো",
@@ -15260,18 +15332,6 @@
         "image": ""
       },
       {
-        "id": "da54812eee1a773d1983",
-        "title": "নতুন বাণিজ্য চুক্তির সমীকরণে যুক্তরাষ্ট্রের বাজারে কঠিন চাপে দেশের রপ্তানি খাত - বাংলার আলো নিউজ",
-        "summary": "নতুন বাণিজ্য চুক্তির সমীকরণে যুক্তরাষ্ট্রের বাজারে কঠিন চাপে দেশের রপ্তানি খাত বাংলার আলো নিউজ",
-        "content": "নতুন বাণিজ্য চুক্তির সমীকরণে যুক্তরাষ্ট্রের বাজারে কঠিন চাপে দেশের রপ্তানি খাত বাংলার আলো নিউজ",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sQ1FpREE5cHRLQThVdW9CZjNaV3Q3elk1WnNNTFUwTjN2U2Y1cFAtRUpYZWJoZkdPM1VhcnViTVVOWmJNTGx5SEtrWTI2QzV5SkpvVQ?oc=5",
-        "publisher": "বাংলার আলো নিউজ",
-        "category": "Bangladesh",
-        "published": "2026-12-17T08:38:34+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
         "id": "2b81c54f7a6391de0998",
         "title": "আইন লঙ্ঘনকারীদের প্রার্থিতা বাতিল করা উচিত - কালের কণ্ঠ",
         "summary": "আইন লঙ্ঘনকারীদের প্রার্থিতা বাতিল করা উচিত কালের কণ্ঠ",
@@ -15292,6 +15352,18 @@
         "publisher": "Banglanews24",
         "category": "Politics",
         "published": "2026-12-17T07:46:37+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "c097b03286b3cbedd587",
+        "title": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ - Jamuna Television",
+        "summary": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ Jamuna Television",
+        "content": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ Jamuna Television",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14ZFpnbkNWZEpKMlZTU2gtZzIwUEtUNXN1UUJrRndHZFJPNTJuTVlzVlVLQ1VIMDg1SUI4ZmFHSUZKb2JfbmVIS2p6QWpFQQ?oc=5",
+        "publisher": "Jamuna Television",
+        "category": "Bangladesh",
+        "published": "2026-12-17T07:31:52+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -15380,6 +15452,18 @@
         "image": ""
       },
       {
+        "id": "bf2b29f95aaf1c8d737d",
+        "title": "আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো - ভিডিও | জাগোনিউজ২৪.কম - Jagonews24",
+        "summary": "আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো - ভিডিও | জাগোনিউজ২৪.কম Jagonews24",
+        "content": "আবারও জোড়া গোল, হাজার থেকে আর মাত্র ৯ গোল দূরে রোনালদো - ভিডিও | জাগোনিউজ২৪.কম Jagonews24",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Xem4xTVhxWEJUbHJic0x6bXRvQ2s1ZEpxSmdIcVdZZXI4Zm1RRjF3MmlaTUdSZE1SRk5GVDQ5T0cyUUI3YzNkVEZxWVpLYVAyUXRJaWlDZzVmZw?oc=5",
+        "publisher": "Jagonews24",
+        "category": "Football",
+        "published": "2026-12-17T06:19:36+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "8cfa5ce12059229aca40",
         "title": "মার্কিন সেনেটে অন্তত ২০৪২ সাল পর্যন্ত চীনা গাড়ি নিষিদ্ধের বিল পাস - bdnews24.com",
         "summary": "মার্কিন সেনেটে অন্তত ২০৪২ সাল পর্যন্ত চীনা গাড়ি নিষিদ্ধের বিল পাস bdnews24.com",
@@ -15412,6 +15496,18 @@
         "publisher": "প্রথম আলো",
         "category": "Bangladesh",
         "published": "2026-12-17T05:46:03+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "336eab05fd786464a587",
+        "title": "এপস্টিনের বিলে শেষ মুহূর্তে ভেটো ট্রাম্পের, আটকে গেলো লাখ লাখ নথি প্রকাশ - dhakapost.com",
+        "summary": "এপস্টিনের বিলে শেষ মুহূর্তে ভেটো ট্রাম্পের, আটকে গেলো লাখ লাখ নথি প্রকাশ dhakapost.com",
+        "content": "এপস্টিনের বিলে শেষ মুহূর্তে ভেটো ট্রাম্পের, আটকে গেলো লাখ লাখ নথি প্রকাশ dhakapost.com",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDMHZ5SElUa1A5UGdUc2RSTnltd25rclRBV3BzN0tRdkplbEVPcE5jMEpwUnZOSnpLM2NLcjA0TTZVdTl0RG54ZjJuQ2s2SENRYVFoZHBGLWllZw?oc=5",
+        "publisher": "dhakapost.com",
+        "category": "Bangladesh",
+        "published": "2026-12-17T05:43:09+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -15520,6 +15616,18 @@
         "publisher": "দ্য ডেইলি স্টার বাংলা",
         "category": "Education",
         "published": "2026-12-17T03:08:25+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "b434904a2d648a349eef",
+        "title": "আধুনিক শিক্ষা ও অনন্য সুযোগ-সুবিধায় পরিপূর্ণ বসুন্ধরা পাবলিক স্কুল অ্যান্ড কলেজ - কালের কণ্ঠ",
+        "summary": "আধুনিক শিক্ষা ও অনন্য সুযোগ-সুবিধায় পরিপূর্ণ বসুন্ধরা পাবলিক স্কুল অ্যান্ড কলেজ কালের কণ্ঠ",
+        "content": "আধুনিক শিক্ষা ও অনন্য সুযোগ-সুবিধায় পরিপূর্ণ বসুন্ধরা পাবলিক স্কুল অ্যান্ড কলেজ কালের কণ্ঠ",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WdjNDbk1mZ1AxUW5rLXBGdEpRTDJyQVIxSVp5WGdHT3l4dW1kVzdJcy1SbkdMWmluSHFhbVE1LUpOSGhxakt5VTczMzctOWt5SnJLaFNZMlc1STN0eUkzR0FlYWFiMUM4dGtnaGNSYVpXcnc?oc=5",
+        "publisher": "কালের কণ্ঠ",
+        "category": "Education",
+        "published": "2026-12-17T03:07:25+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -15736,6 +15844,18 @@
         "publisher": "প্রথম আলো",
         "category": "Gaming",
         "published": "2026-12-16T17:45:00+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "6ee142b900309ee854e1",
+        "title": "মোহাম্মদপুরে মা-মেয়ে হত্যা: ময়নাতদন্ত প্রতিবেদনে আটকে তদন্ত - bdnews24.com",
+        "summary": "মোহাম্মদপুরে মা-মেয়ে হত্যা: ময়নাতদন্ত প্রতিবেদনে আটকে তদন্ত bdnews24.com",
+        "content": "মোহাম্মদপুরে মা-মেয়ে হত্যা: ময়নাতদন্ত প্রতিবেদনে আটকে তদন্ত bdnews24.com",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YcGpqNTRLRmtoNVdfNVNSWVlfTl9rMlNjNWhONnAzdTlseGhtcHRpT3VMRUpJdWQyRVI5RGZuQ3A4VnJfY0IxMzhjdVk2UzJVMlZjRFQxQTZHNjhCdlE?oc=5",
+        "publisher": "bdnews24.com",
+        "category": "Education",
+        "published": "2026-12-16T17:42:00+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -16184,6 +16304,18 @@
         "image": ""
       },
       {
+        "id": "aecdb9fbeddf12f92a16",
+        "title": "১৫ কোটি রুপিতে রাজস্থান রয়্যালসে নাহিদ - bdnews24.com",
+        "summary": "১৫ কোটি রুপিতে রাজস্থান রয়্যালসে নাহিদ bdnews24.com",
+        "content": "১৫ কোটি রুপিতে রাজস্থান রয়্যালসে নাহিদ bdnews24.com",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VN1dyZUFOd0JxSEtPci1KUjgxdURQOHZrXzV4NDhzNjVkRUVSVVhONE9pT0lQSVNHWU5TOGFIVlJqaUVjaVdFODBveWtNUXJHZ3NGejRmSGlVdw?oc=5",
+        "publisher": "bdnews24.com",
+        "category": "Cricket",
+        "published": "2026-12-16T12:21:00+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "90e84f3b9f0801059eaf",
         "title": "তারুণ্যের মিলনমেলায় বসুন্ধরা শুভসংঘের ঢাকা বিভাগীয় সম্মেলন - Banglanews24",
         "summary": "তারুণ্যের মিলনমেলায় বসুন্ধরা শুভসংঘের ঢাকা বিভাগীয় সম্মেলন Banglanews24",
@@ -16364,6 +16496,18 @@
         "image": ""
       },
       {
+        "id": "d475e8ed6138f509826c",
+        "title": "৭৯ বছর বয়সে না ফেরার দেশে সাবেক ফুটবলার শফিকুজ্জামান - Jagonews24",
+        "summary": "৭৯ বছর বয়সে না ফেরার দেশে সাবেক ফুটবলার শফিকুজ্জামান Jagonews24",
+        "content": "৭৯ বছর বয়সে না ফেরার দেশে সাবেক ফুটবলার শফিকুজ্জামান Jagonews24",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xNzJxcUxMRHNQNEFwejhxOFZDWEttYWVReHl0SjJtcDF5XzhNb2l1eHNJcTJJVS1SWks3WkF4THV3R3Y5QVFOek1vOC1IR2MyU2dsZHF0MnFRdw?oc=5",
+        "publisher": "Jagonews24",
+        "category": "Sports",
+        "published": "2026-12-16T10:27:25+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "18b6c9445c0f6a592359",
         "title": "আইপিএলে শেষ মুহূর্তে পাঁচ বাংলাদেশি, পেছনের গল্প জানালেন তামিম - Jagonews24",
         "summary": "আইপিএলে শেষ মুহূর্তে পাঁচ বাংলাদেশি, পেছনের গল্প জানালেন তামিম Jagonews24",
@@ -16540,6 +16684,18 @@
         "publisher": "bdnews24.com",
         "category": "Health",
         "published": "2026-12-16T08:40:00+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "f7a3fba3030208e39332",
+        "title": "এনভিডিয়ার চিপ পাচার মামলায় অভিযুক্ত চীনা নির্বাহীর পদত্যাগ - bdnews24.com",
+        "summary": "এনভিডিয়ার চিপ পাচার মামলায় অভিযুক্ত চীনা নির্বাহীর পদত্যাগ bdnews24.com",
+        "content": "এনভিডিয়ার চিপ পাচার মামলায় অভিযুক্ত চীনা নির্বাহীর পদত্যাগ bdnews24.com",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qRnIyOWNQOVpwc0VxV1JlTnRvaTB0anA1aEtuNzBWTm5pUEtyQjJmMWJ6dHNKTEhEOGF4eHBEZzc5dHE5d3RFcGs2ZGlJMXo4YUF1UjV3?oc=5",
+        "publisher": "bdnews24.com",
+        "category": "Business",
+        "published": "2026-12-16T08:22:00+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -16960,6 +17116,18 @@
         "publisher": "SAMAKAL",
         "category": "Bangladesh",
         "published": "2026-12-16T02:13:00+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "dd4b963852f3b9f34a8f",
+        "title": "বীর শহীদদের প্রতি শ্রদ্ধা জানাতে জাতীয় স্মৃতিসৌধে মানুষের ঢল - Jamuna Television",
+        "summary": "বীর শহীদদের প্রতি শ্রদ্ধা জানাতে জাতীয় স্মৃতিসৌধে মানুষের ঢল Jamuna Television",
+        "content": "বীর শহীদদের প্রতি শ্রদ্ধা জানাতে জাতীয় স্মৃতিসৌধে মানুষের ঢল Jamuna Television",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3MG1Hd2RyN0ROSFprVE04TnozNWZ2anhOQzJtRzJPbDJBeUpTVWtMM2FmV1F5VnZNRDZfcGo1WGc2Vkh2eVp0SGNiSm9aZw?oc=5",
+        "publisher": "Jamuna Television",
+        "category": "Bangladesh",
+        "published": "2026-12-16T01:42:31+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -17391,6 +17559,18 @@
         "url": "https://news.google.com/rss/articles/CBMimghBVV95cUxNQ1dPV3BOMHRBSndia3M5azhvZkgyV0hCNDRCSnctQ0tQUGpCTnMxQmdqM1VLa3QwWm82VXUzdlRzRi1ZNDlBRFBaQzZrVi00eE9rckJmWnZ3NmhOVmx4YmtrY2piT0haRGlWa1lvY1A4cDFISjVFWmlTNGotRkdBNFhjaU5aWHk1TFMzVE9ncDNuTTJ2bDYzWDVHX3Jya1JIaW9nMFhjTTRNQ3dkeDVVMVBuY1M2ejVtX0NfWUhXd0M1dEh4ZWlQbUVWSk5CVjhsMFpjRlpYOWtfS3FPMGI1eVpJMFFNdU5TOTBKU21iczlzOTFjTTN1anlHX3NZSmppYnVMRjhzeWhhZ1ljMzl1SzRIWm1VZURvSDVVVWR6SE5UcTNCcTVPMGUzSTJETlhzaFlBV0NDQ1UtYWI4SndWRG1JTmhQVnJpTFhQdGh2YzNYVE5aNERnRmJUUVFKeExMbENJNFVYT1c3YlBLa285S3E3cFVLOXE1ODA0WlRTRGtHVEE1VmVlLWtYNVJIQUpnSlNybzNvbzJkczNqNXV2QVZ3SE5oX0VrVTlqeUk0ckxjVTlsN2Zxa3gzUlROVG53Szc3Z2hHNzZmUWpWT2hRNklDS25fQ0xBb01sRWNXWkIweHF3Z20zNkRHUUxXVDA0SkJRUmFnSzRSUkNwQzJzdVRUc2tRYnEyWXpHc1BlbGFpQU5LOE1IdGh2QUsyclZ3ZkNpVTVPR2lHbXNNbFl5eUNseHByNzhZODUxRzA3OFpiVFhwWmd2WFJqQmIwRi1nQlNnRWVSdEVhR1ZDZDVadUl5cjdWT3pMd21zamRiVUN1aFpFdUg4NkNzWGVQWVFoOVZmUkJPekFoWVR6QTRfaUJBSTdQTy1pVUVBOEhsY1FCYm1ycGJpS2ZpbUlGMm5LbXRuZTdwc0haTXdac2ppQnRIUTFHSmZJeVdlMGxKclBTLVhDcVJ3Tng0X3J1c0xRd2E2bXBfdElRcW9FWjJwY0VMTHNQaGNuemVUa1RneXJJXzdlV29adFZZbjdBa1JSTmRiMlgzTTY1LWNyYV9PU0R0UGRVQmpsSW53YnFDN1NZTmFFcGdkZm9vZkkyWVRVZEVKaUtRZk5wQlMzSjJNTlVPSHJFNjdKTXRaa2pfRF9jajZXdTN0WXN6M0xvNWNfZVZMUHhJenJ5RkNZdURadENleFlWY05TUHQxOHBtaUtfWjRWXzVxR2RYcnRzZnJvcE80eTVrTDd6S0RqbW85ZGN1NEJQbkROX0tnd3lsQktIVWxWZl9xbzM3TW9tbkwzWmpBdFpYZlZib3JiV1lsdXAybTc3ell3TkR2ZGw4WHd2RE9OeURYS2lHaEdYZFgwaldLaTJwNmtMd3BFQnFEb0p2Zk1qSjV2aUE?oc=5",
         "publisher": "Channel 24",
         "category": "Bangladesh",
+        "published": "2026-12-15T16:43:00+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "e2aa4c06ed488f229e61",
+        "title": "স্থানীয় সরকার নির্বাচনের রাজনৈতিক উত্তাপ ইসির গায়ে লাগাতে চাই না: সিইসি - বাংলাদেশ টাইমস",
+        "summary": "স্থানীয় সরকার নির্বাচনের রাজনৈতিক উত্তাপ ইসির গায়ে লাগাতে চাই না: সিইসি বাংলাদেশ টাইমস",
+        "content": "স্থানীয় সরকার নির্বাচনের রাজনৈতিক উত্তাপ ইসির গায়ে লাগাতে চাই না: সিইসি বাংলাদেশ টাইমস",
+        "url": "https://news.google.com/rss/articles/CBMizAZBVV95cUxPVTFsTWdkdjY1M0lPM0c5YXVBYm9qQV94ZGdfTGxhNDFuNkJvYnFiQjFxVHJBdGJ4U0FaOV9ZbzRac3FZQmliRHpIMUtuNlhVWThkOEhuTUl5akRwdzZJQ2NXSFljWk1nWVlIWGNiOWlpWXAtc1ppZDJnQjdWLUpSQldKOGQ3REhYTEcyc2ljTHcxM0dxWjd3a0I5Z01oWE1wbUpUc2haOHJRYlNFRElpMWRYazExRE5MUWJ1eTZyX1YyRWhJNnhxaEFTNVMteFp3aFN3ZDhlNFRkM2YxVXdnU2VuRkFvUDNVTEQtMWJsMjgwamtSSWFHU21SZ1BGbnRyQlEwa0Y3cWc3NnJId3RqQmFNdHB6SERXQ2RKTnpINEVyc25aSXVnc1lHTjhWZHkxeTFlM09Lel9qQ3FpbEVGWDdVSjhtWS12Q3Y0bkdqNHVGUlpLeTZnSmJrSURvdmlpY2NTMlBpcy14alYtUjFjdGVoZG1FRDNQQ20wLVVnNkpJWTFWdk5aYV9wRjJsV2JpUGh1bE11b3lHcXEyUHNGcTQ2OVR5LU52U0tjSzNIT3VTZ1hLb1VTcVllNE1LTXplWWhJVWgweEtpY2swbDFGOHJrX2dILVlqeHFrbnRfUUVtblVpbkRHM2NVWFpQWE1aOHQ5Y1hZZ1FGV3h2dVRUVFBvcGFRMkFpbHFESktsT25lZkVXMkhpSzhpR1A5cHlhcEtMZGRsTFl0aU9sbWVOTjI3S01reUFMQjlqQmd4enVMdklZVk1KaVVXTmZ2WENZUEtJVTB2Rk5NdWFtMWp2aWhGaXQzaWZ1ajNmUE1kaERacmFLLW1mR0NfSWxVcUs1bkE1LS05bEpPVXVab095NlhNODJ1VzJpRWRsZzJZb2F5QnZGUWZ4UHh3WWV0aC1ReDFGQ09rdXlvRWJZTTJYQWRqdGZReWdJaXZxcFlwVGtFc0k2SFdkYU0weFRrTERoN0ZXeG5rX2lVTXVfdHNNeW02SW92WFQ2em96NGlsMWtuNUt5S0RGTEZQd3FxelJ2aWdGRlEyMXdNYlV1NTkxbUI4X1FYZjVsMlJpVUxLZ3g2NXVkQTdPa3FIeDhzdE5pSXByNml6V2ZEOHdu?oc=5",
+        "publisher": "বাংলাদেশ টাইমস",
+        "category": "Politics",
         "published": "2026-12-15T16:43:00+00:00",
         "lang": "bn",
         "image": ""
@@ -18140,6 +18320,18 @@
         "image": ""
       },
       {
+        "id": "7b176c51f58d0c9fe83c",
+        "title": "‘স্থানীয় সরকার নির্বাচনে কোনো রাজনৈতিক চাপ নেই’ - newsg24",
+        "summary": "‘স্থানীয় সরকার নির্বাচনে কোনো রাজনৈতিক চাপ নেই’ newsg24",
+        "content": "‘স্থানীয় সরকার নির্বাচনে কোনো রাজনৈতিক চাপ নেই’ newsg24",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wQkNGYVhiTGQtU1pQdi1lMUF3ekd1UmVfdVp6Y2M1eVFfaVZoMzRXU1FPaGVfQWpCTXJYMHI2VEg2NXBfVTdEazFSOEZXWkRCTnhHOWFqaGk3MVB3?oc=5",
+        "publisher": "newsg24",
+        "category": "Politics",
+        "published": "2026-12-15T11:53:04+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "31a44f00f1d257a99775",
         "title": "২০২৬ সালে 'ভিয়েতনাম শিল্প, বাণিজ্য ও পরিষেবা' পুরস্কারে ভূষিত ১২৬টি ব্যবসা প্রতিষ্ঠানকে সম্মাননা জানানো হচ্ছে। - Vietnam.vn",
         "summary": "২০২৬ সালে 'ভিয়েতনাম শিল্প, বাণিজ্য ও পরিষেবা' পুরস্কারে ভূষিত ১২৬টি ব্যবসা প্রতিষ্ঠানকে সম্মাননা জানানো হচ্ছে। Vietnam.vn",
@@ -18548,6 +18740,18 @@
         "image": ""
       },
       {
+        "id": "9f83f19a1edb59ced080",
+        "title": "এক সপ্তাহের মধ্যে ১ হাজার ৩০০ মেডিকেল টেকনোলজিস্ট নিয়োগ প্রক্রিয়া শুরু - dhakapost.com",
+        "summary": "এক সপ্তাহের মধ্যে ১ হাজার ৩০০ মেডিকেল টেকনোলজিস্ট নিয়োগ প্রক্রিয়া শুরু dhakapost.com",
+        "content": "এক সপ্তাহের মধ্যে ১ হাজার ৩০০ মেডিকেল টেকনোলজিস্ট নিয়োগ প্রক্রিয়া শুরু dhakapost.com",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xUzVRV0JQY3FKRU9hT0taTE9FZy13d2FDYnh6Nkw1dG8zSTZPbThsTEJCWmNxQUI0dk15ODFGVkhSZGF1VUhCUkhEREtsTmRo?oc=5",
+        "publisher": "dhakapost.com",
+        "category": "Education",
+        "published": "2026-12-15T08:22:42+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "fbf75c1ba4c7441dc7a7",
         "title": "সিরিয়ায় আইএসের সাবেক নেতা আবু বকর আল-বাগদাদির ঘনিষ্ঠ সহযোগী গ্রেপ্তার - bdnews24.com",
         "summary": "সিরিয়ায় আইএসের সাবেক নেতা আবু বকর আল-বাগদাদির ঘনিষ্ঠ সহযোগী গ্রেপ্তার bdnews24.com",
@@ -18580,6 +18784,30 @@
         "publisher": "দেশ রূপান্তর",
         "category": "Bangladesh",
         "published": "2026-12-15T08:01:26+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "11c76cdabc222d5ad751",
+        "title": "রাজনীতি | রাজনীতির সর্বশেষ খবর | Politics News | Prothom Alo - প্রথম আলো",
+        "summary": "রাজনীতি | রাজনীতির সর্বশেষ খবর | Politics News | Prothom Alo প্রথম আলো",
+        "content": "রাজনীতি | রাজনীতির সর্বশেষ খবর | Politics News | Prothom Alo প্রথম আলো",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rWHRiSWZ2R1FwZ0NPT2stZ2JnVE5HZUNyd1Axb3VZcUhnODBuUTQ1LTlvQ21USWpBclpTRmlsMXdRcnNmZ2VjT0lOaw?oc=5",
+        "publisher": "প্রথম আলো",
+        "category": "Bangladesh",
+        "published": "2026-12-15T08:00:00+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "38e8361fbebd194c6f5d",
+        "title": "প্রাথমিক বিদ্যালয়ে ভর্তি এবং বিশ্ববিদ্যালয়ে ভর্তির জন্য স্কুল ট্রান্সক্রিপ্ট অবশ্যই নির্ভুল, সম্পূর্ণ, ত্রুটিমুক্ত এবং বৈধ হতে হবে। - Vietnam.vn",
+        "summary": "প্রাথমিক বিদ্যালয়ে ভর্তি এবং বিশ্ববিদ্যালয়ে ভর্তির জন্য স্কুল ট্রান্সক্রিপ্ট অবশ্যই নির্ভুল, সম্পূর্ণ, ত্রুটিমুক্ত এবং বৈধ হতে হবে। Vietnam.vn",
+        "content": "প্রাথমিক বিদ্যালয়ে ভর্তি এবং বিশ্ববিদ্যালয়ে ভর্তির জন্য স্কুল ট্রান্সক্রিপ্ট অবশ্যই নির্ভুল, সম্পূর্ণ, ত্রুটিমুক্ত এবং বৈধ হতে হবে। Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGk1LWxaVXowOGFqQzBmYzRRcGNFcXB0NkQyWm1zTkxocE96b2pzSDFTakNlYV9tWTdEcE1kaGQ5blFuLW1teWtHcEdjdGtkZERLY0VreVE5UjZmcWQ1a0dyOXBpVEE1TnZSVUx3LUhKSHFHaWhIU1doaTBqWkdCVU5wUE0taDJ4a1BpTUk2SzRqb1NncXVVZzA5REJMaTQ?oc=5",
+        "publisher": "Vietnam.vn",
+        "category": "Education",
+        "published": "2026-12-15T08:00:00+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -19172,18 +19400,6 @@
         "image": ""
       },
       {
-        "id": "f6e88eeb17847c5b7706",
-        "title": "গঙ্গার পানিবণ্টনে গ্যারান্টি ক্লজসহ নতুন চুক্তিতে ভারতকে বারবার তাগাদা দেওয়া হয়েছে: পানিসম্পদমন্ত্রী - Jamuna Television",
-        "summary": "গঙ্গার পানিবণ্টনে গ্যারান্টি ক্লজসহ নতুন চুক্তিতে ভারতকে বারবার তাগাদা দেওয়া হয়েছে: পানিসম্পদমন্ত্রী Jamuna Television",
-        "content": "গঙ্গার পানিবণ্টনে গ্যারান্টি ক্লজসহ নতুন চুক্তিতে ভারতকে বারবার তাগাদা দেওয়া হয়েছে: পানিসম্পদমন্ত্রী Jamuna Television",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aZG5CMFNHZWZId3ljU0FFRDl2UWdKQVBTekZxb09ySkJQcVdreEVMLU5sZzlMV0ZlMVpDUGZNdmJqUHFoazdfMHQyOXpiZw?oc=5",
-        "publisher": "Jamuna Television",
-        "category": "Bangladesh",
-        "published": "2026-12-14T20:35:41+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
         "id": "ccab881ebe4edb831a27",
         "title": "জলবায়ু মোকাবিলায় বাংলাদেশ-মালদ্বীপের সমঝোতা - Shomoyer Alo",
         "summary": "জলবায়ু মোকাবিলায় বাংলাদেশ-মালদ্বীপের সমঝোতা Shomoyer Alo",
@@ -19264,54 +19480,6 @@
         "publisher": "Aaro Ananda",
         "category": "Football",
         "published": "2026-12-14T18:01:41+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "6507538625e7c5f28d98",
-        "title": "বাংলাদেশিদের প্রত্যাবাসন উদ্যোগের মধ্যে পর্তুগাল প্রধানমন্ত্রীর নতুন বার্তা - দৈনিক ইনকিলাব",
-        "summary": "বাংলাদেশিদের প্রত্যাবাসন উদ্যোগের মধ্যে পর্তুগাল প্রধানমন্ত্রীর নতুন বার্তা দৈনিক ইনকিলাব",
-        "content": "বাংলাদেশিদের প্রত্যাবাসন উদ্যোগের মধ্যে পর্তুগাল প্রধানমন্ত্রীর নতুন বার্তা দৈনিক ইনকিলাব",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uMXQ5MmJrUE52X2hHQkRBTldBTGc5MndDbUpDdGJ6YXZSTGhmU2drTFA5TGx2Skc2eGRHZ2lUM2txeXh4RlB6TC0zZGRqb0pGdHpjZHBqQ1pRRTQ?oc=5",
-        "publisher": "দৈনিক ইনকিলাব",
-        "category": "Bangladesh",
-        "published": "2026-12-14T18:00:42+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "47cf5f1e9bc071f68345",
-        "title": "প্রবাসী আয়ের গতি কমেছে - দৈনিক ইনকিলাব",
-        "summary": "প্রবাসী আয়ের গতি কমেছে দৈনিক ইনকিলাব",
-        "content": "প্রবাসী আয়ের গতি কমেছে দৈনিক ইনকিলাব",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9obTh6RmFRSkFVd0U2d3djUFpUZmc5VEdiUENOdlUwWUU5VmRKSVRLZ0R4dC1jQnpBQWpJZW1TMTdQcUZvYnU3T3BCZDFCbDBtaWdNT3BJU0NCQms?oc=5",
-        "publisher": "দৈনিক ইনকিলাব",
-        "category": "Bangladesh",
-        "published": "2026-12-14T18:00:26+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "fc6667892a9785eabf28",
-        "title": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন পরিযায়ী পাখির অজুহাত দিল্লির - দৈনিক ইনকিলাব",
-        "summary": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন পরিযায়ী পাখির অজুহাত দিল্লির দৈনিক ইনকিলাব",
-        "content": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন পরিযায়ী পাখির অজুহাত দিল্লির দৈনিক ইনকিলাব",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nQ0U5RmlVU0c2ekZYRjdVczZkOVptMndCZWwtWlJtelNyYm1Wdm14dkdhckVfMHViQTRPak9lRzFHT29GZkxJWDNJQjVPU2JVWnhGdjlTTU5GQnBa?oc=5",
-        "publisher": "দৈনিক ইনকিলাব",
-        "category": "Bangladesh",
-        "published": "2026-12-14T18:00:26+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "0f3745576dd21dd39279",
-        "title": "নতুন বাংলাদেশে ব্যাডমিন্টনে আশা - Amader Shomoy",
-        "summary": "নতুন বাংলাদেশে ব্যাডমিন্টনে আশা Amader Shomoy",
-        "content": "নতুন বাংলাদেশে ব্যাডমিন্টনে আশা Amader Shomoy",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vOExtallYVmhSWEpQQ0g1bzhRVjlmaTM3YTdsMGtHbVdtU2JRRldhMHBrUWxZTHdibmE2Q0Mydkg0QnZVVEY1ZEpuVHhZalhiZU5jVUZxdW5DeGQ2WFZKSm9lVkwzT0U?oc=5",
-        "publisher": "Amader Shomoy",
-        "category": "Bangladesh",
-        "published": "2026-12-14T18:00:00+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -19676,18 +19844,6 @@
         "image": ""
       },
       {
-        "id": "597626062c0683705417",
-        "title": "এশিয়ান কিকবক্সিং চ্যাম্পিয়নশিপে ভারতকে হারিয়ে বাংলাদেশের মোর্তজার জয় - Somoy News",
-        "summary": "এশিয়ান কিকবক্সিং চ্যাম্পিয়নশিপে ভারতকে হারিয়ে বাংলাদেশের মোর্তজার জয় Somoy News",
-        "content": "এশিয়ান কিকবক্সিং চ্যাম্পিয়নশিপে ভারতকে হারিয়ে বাংলাদেশের মোর্তজার জয় Somoy News",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54b051R291QzNiWUVLNTc1YnR4cnBnNi00aFk2U195SUkyblRsNzBlNWtZeWF1cENqVDBteGw1U0lUOGVVWlAzQUx1dHBfZGdHcUdacUJheHZuUUhxSEE?oc=5",
-        "publisher": "Somoy News",
-        "category": "Bangladesh",
-        "published": "2026-12-14T14:09:26+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
         "id": "1a3202bf068f804b501d",
         "title": "পড়ায় মন বসে না শিশুর? কাজে লাগতে পারে পোমোডোরো পদ্ধতি - দ্য ডেইলি স্টার বাংলা",
         "summary": "পড়ায় মন বসে না শিশুর? কাজে লাগতে পারে পোমোডোরো পদ্ধতি দ্য ডেইলি স্টার বাংলা",
@@ -19708,18 +19864,6 @@
         "publisher": "Daily Naya Diganta",
         "category": "Politics",
         "published": "2026-12-14T13:45:00+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "55a0f8ae50ade73e6be9",
-        "title": "ফোকাল পয়েন্ট কর্মকর্তাদের নিয়ে ইনভেস্ট বাংলাদেশের কর্মশালা | অর্থনীতি | সর্বশেষ সংবাদ | আজকের খবর - বাংলাদেশ বুলেটিন",
-        "summary": "ফোকাল পয়েন্ট কর্মকর্তাদের নিয়ে ইনভেস্ট বাংলাদেশের কর্মশালা | অর্থনীতি | সর্বশেষ সংবাদ | আজকের খবর বাংলাদেশ বুলেটিন",
-        "content": "ফোকাল পয়েন্ট কর্মকর্তাদের নিয়ে ইনভেস্ট বাংলাদেশের কর্মশালা | অর্থনীতি | সর্বশেষ সংবাদ | আজকের খবর বাংলাদেশ বুলেটিন",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BdWdmbV9kTHBRWXB5UDV0LU5DY3dYanNKUXRFaHR6R1pZVld1ZVJWTG9fQlN6X3o4c1lwY2hNeHZHY1I4S0xkcFVZQlNZbG1ZSjg0WnNn?oc=5",
-        "publisher": "বাংলাদেশ বুলেটিন",
-        "category": "Bangladesh",
-        "published": "2026-12-14T13:32:00+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -19772,18 +19916,6 @@
         "image": ""
       },
       {
-        "id": "771f9856ac26726f8079",
-        "title": "নেপালকে হারিয়ে শেষ চারের আশা বাঁচিয়ে রাখল বাংলাদেশ - Jagonews24",
-        "summary": "নেপালকে হারিয়ে শেষ চারের আশা বাঁচিয়ে রাখল বাংলাদেশ Jagonews24",
-        "content": "নেপালকে হারিয়ে শেষ চারের আশা বাঁচিয়ে রাখল বাংলাদেশ Jagonews24",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96UnJJM05LN3NXODkxeENuOWlWNFEwS09GazNSeVN6dDNpbkNxQ2ZsdHI5WkdfRVItUERtMHlMRHhHc0todnhtdjNxVUFPRkw5ZGxDbHVlTTBORFZkWnNJUjJkQQ?oc=5",
-        "publisher": "Jagonews24",
-        "category": "Bangladesh",
-        "published": "2026-12-14T13:26:21+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
         "id": "16c13a78b377dcf7dd35",
         "title": "চার গোলে পিছিয়ে পড়েও প্রাইমএশিয়ার অবিশ্বাস্য জয়, তিন ম্যাচের নিষ্পত্তিই টাইব্রেকারে, শেষ আটে ইস্টার্ন - প্রথম আলো",
         "summary": "চার গোলে পিছিয়ে পড়েও প্রাইমএশিয়ার অবিশ্বাস্য জয়, তিন ম্যাচের নিষ্পত্তিই টাইব্রেকারে, শেষ আটে ইস্টার্ন প্রথম আলো",
@@ -19820,30 +19952,6 @@
         "image": ""
       },
       {
-        "id": "ef78a7899f30f23bb696",
-        "title": "৫ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর - দ্য ডেইলি স্টার বাংলা",
-        "summary": "৫ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর দ্য ডেইলি স্টার বাংলা",
-        "content": "৫ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর দ্য ডেইলি স্টার বাংলা",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OZkhvYzN2QmNfbG9vSlVoWmxVSGtxZ3Z4X1JFUXlvN0hYZmpXMFdOcWlmTWFwcjVGZG95a3VYcWtsdUFEMS1hVjVfdHRONV9hZ2YzSEFHU2pHSTdtbEpBZGZzbmtZdnBQb1E3TQ?oc=5",
-        "publisher": "দ্য ডেইলি স্টার বাংলা",
-        "category": "Environment & Climate",
-        "published": "2026-12-14T13:17:48+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "70def783fc060c56a069",
-        "title": "আরব আমিরাত গেলো বাংলাদেশের যুব আরচারি দল - Jagonews24",
-        "summary": "আরব আমিরাত গেলো বাংলাদেশের যুব আরচারি দল Jagonews24",
-        "content": "আরব আমিরাত গেলো বাংলাদেশের যুব আরচারি দল Jagonews24",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vRFowUURqZmQyc0ZpOXkxYkNvR19BdkN0MHRNWDJxM1p0V0JIWEpVZ2NvVkc2eEt6VjRyS2pJRGlNdDdWTVdTb0dSc1JTNnpDWUJ4OWJXOU1TZw?oc=5",
-        "publisher": "Jagonews24",
-        "category": "Bangladesh",
-        "published": "2026-12-14T13:17:00+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
         "id": "9343b6deb11f36e422dd",
         "title": "জলবায়ু মোকাবিলায় বাংলাদেশ-মালদ্বীপের পাঁচ বছর মেয়াদি চুক্তি - dhakapost.com",
         "summary": "জলবায়ু মোকাবিলায় বাংলাদেশ-মালদ্বীপের পাঁচ বছর মেয়াদি চুক্তি dhakapost.com",
@@ -19864,18 +19972,6 @@
         "publisher": "Jagonews24",
         "category": "Cricket",
         "published": "2026-12-14T12:42:00+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "cd0e59ce94f52548f29e",
-        "title": "শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়তে সরকার কাজ করছে : আবদুস সালাম - কালের কণ্ঠ",
-        "summary": "শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়তে সরকার কাজ করছে : আবদুস সালাম কালের কণ্ঠ",
-        "content": "শহীদ বুদ্ধিজীবীদের স্বপ্নের বাংলাদেশ গড়তে সরকার কাজ করছে : আবদুস সালাম কালের কণ্ঠ",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lTExXbDZLYnJpWmZTTER4UFpVSnByRTQtbU1qM3FsVHFDZ0wtMWVyMHY2Q09YSjFYTTk1YTZLU1cxRkFLM2U2UGRrWmo5bFNTNHh4N0VmV2tsZ3BPckN6MUlnV1ROUlI0LWxR?oc=5",
-        "publisher": "কালের কণ্ঠ",
-        "category": "Bangladesh",
-        "published": "2026-12-14T12:41:45+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -20236,6 +20332,18 @@
         "publisher": "Banglanews24",
         "category": "Politics",
         "published": "2026-12-14T08:42:26+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "cfc29508d48997816a11",
+        "title": "সহযোগিতা বাড়াতে বাংলাদেশ-মালদ্বীপের মধ্যে ১১ সমঝোতা সই - dhakapost.com",
+        "summary": "সহযোগিতা বাড়াতে বাংলাদেশ-মালদ্বীপের মধ্যে ১১ সমঝোতা সই dhakapost.com",
+        "content": "সহযোগিতা বাড়াতে বাংলাদেশ-মালদ্বীপের মধ্যে ১১ সমঝোতা সই dhakapost.com",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLc05FVVFkUEdSSmo2bzNxQUk0bURiNGpHSEpzY3kwYWJLcXljY3ZGM3ZlSWxmM2FYQ1pBRU1kdnRPdzlUQm54X2ZJUzByMlpJVGZz?oc=5",
+        "publisher": "dhakapost.com",
+        "category": "Education",
+        "published": "2026-12-14T08:40:49+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -21448,6 +21556,18 @@
         "publisher": "প্রথম আলো",
         "category": "Sports",
         "published": "2026-12-13T10:36:12+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "93a9cd6b87a2955625d4",
+        "title": "নিরাপত্তা ও ভ্রমণ নথি নিশ্চিত না হওয়া পর্যন্ত হাসিনাকে না ফেরার পরামর্শ মোমেনের - দ্য ডেইলি স্টার বাংলা",
+        "summary": "নিরাপত্তা ও ভ্রমণ নথি নিশ্চিত না হওয়া পর্যন্ত হাসিনাকে না ফেরার পরামর্শ মোমেনের দ্য ডেইলি স্টার বাংলা",
+        "content": "নিরাপত্তা ও ভ্রমণ নথি নিশ্চিত না হওয়া পর্যন্ত হাসিনাকে না ফেরার পরামর্শ মোমেনের দ্য ডেইলি স্টার বাংলা",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NeFdvME1NNTZqWGZLNUN0VmJ4anowdXdqeFdsTGhlVG9Vbm11c3NHMkdsRVd2V1dNVW9udnE3Z2hNcGJxZW9oN0JkSFlhMGt6RTFYdW1neEVMTVBvMFB0YzlSNVFHWVc3ZTV4M1lpODFqOXAzdnlyRg?oc=5",
+        "publisher": "দ্য ডেইলি স্টার বাংলা",
+        "category": "Cybersecurity",
+        "published": "2026-12-13T10:33:22+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -24032,6 +24152,18 @@
         "image": ""
       },
       {
+        "id": "163064a138590255ddaf",
+        "title": "‘বাতের আংটি’ দিয়ে চতুর্থ মৌসুমের সমাপ্তি টানছে কোক স্টুডিও বাংলা - Jagonews24",
+        "summary": "‘বাতের আংটি’ দিয়ে চতুর্থ মৌসুমের সমাপ্তি টানছে কোক স্টুডিও বাংলা Jagonews24",
+        "content": "‘বাতের আংটি’ দিয়ে চতুর্থ মৌসুমের সমাপ্তি টানছে কোক স্টুডিও বাংলা Jagonews24",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44aHRwMUl2X25WX2xaeC1Md3ZCWnQtVncwSjE4anMyT2s3NmgxSU4yTmNIbUpsRGxPVmg5UGozUm0tS1oxSWgySTRJN2lWZnNnaTlncTV4SUxldWJ3LUt2ZHlBQQ?oc=5",
+        "publisher": "Jagonews24",
+        "category": "Entertainment",
+        "published": "2026-12-11T13:06:56+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "31bf586c14c7ae405d42",
         "title": "পলাতকদের বাংলাদেশে আর রাজনীতি করার সুযোগ নেই: মীর শাহে আলম - Jugantor",
         "summary": "পলাতকদের বাংলাদেশে আর রাজনীতি করার সুযোগ নেই: মীর শাহে আলম Jugantor",
@@ -26032,6 +26164,18 @@
         "publisher": "প্রথম আলো",
         "category": "Education",
         "published": "2026-12-10T05:30:45+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
+        "id": "ae1477f7597a08b575ab",
+        "title": "মহানগর মডেল স্কুল এন্ড কলেজে শিক্ষক নিয়োগ - Dainik Shiksha",
+        "summary": "মহানগর মডেল স্কুল এন্ড কলেজে শিক্ষক নিয়োগ Dainik Shiksha",
+        "content": "মহানগর মডেল স্কুল এন্ড কলেজে শিক্ষক নিয়োগ Dainik Shiksha",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWMxRUhaMzcwelV5bnFpT1QtempULXdfTk16eTRFako2YjBNb3h2TVB6TWtYSlhwTlpGRGdWamVzTmZQeXhjUXltUi1jMTNLbTRGTHRpd0pkWEplY0hTek00SFpNOXg1RzFHZ18tYlVMLWhDS2JTMEpETlYwaE9HRjZ6X0J2ZzZwSGZrdi1NS2hWVkNjWnpwUFNJSEc3V0pGRjkyZA?oc=5",
+        "publisher": "Dainik Shiksha",
+        "category": "Education",
+        "published": "2026-12-10T05:28:00+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -29452,66 +29596,6 @@
         "publisher": "বাংলা টেলিগ্রাফ",
         "category": "Politics",
         "published": "2026-12-08T06:31:52+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "b74a6a8c038e71b3b4bc",
-        "title": "রাজনৈতিক সরকারের অধীনেও সুষ্ঠু নির্বাচন সম্ভব- প্রমাণ করতে চায় ইসি - SAMAKAL",
-        "summary": "রাজনৈতিক সরকারের অধীনেও সুষ্ঠু নির্বাচন সম্ভব- প্রমাণ করতে চায় ইসি SAMAKAL",
-        "content": "রাজনৈতিক সরকারের অধীনেও সুষ্ঠু নির্বাচন সম্ভব- প্রমাণ করতে চায় ইসি SAMAKAL",
-        "url": "https://news.google.com/rss/articles/CBMilAZBVV95cUxNczF2NUpoeVRpRGFjNzJlbkFrc0lkaTRaZDlVUDFLRzNMUlhvcjFxanBYZVY5TmtBNE5EaUoyWEVYamgxV3pqZ3BUVk0xMWwzOGFyMXFxQUFXU3lmc1M1d2h1UWFWSGFSeXZSUEhrSlJOX1h3N1JaZ21tcW5CbFB6di1XUmt6NkI0Uk9wREhUZXVHeVE2UHBLVHpsQ29iR0ZjMFVVWjZfbm54VExFNE4tOUF4N1A3S05FZlJ4R0M5WkMxZWdFc19DUGZKN0JmYmU0Y1JSR0hxVndzRkk2NldYcExKX1l0ZlZxYmhXZHlhaGtvSGVQeFFTRmNQdjlsQlFCX0lzSzJMVjIwekNELUp3ZkptdE1BR0NzZmNYVEZIaTc4UzZ3U0tzTjRkdm5pN2hXcThQX3Z2bVZPRGZ2eFN6N0k4cTFCTFNZWkhiNEQyUHpNZWwwcTktSHhvX0R3YWcwMlRXQXFickQ3c1NRU3kxYTl5Ml9XMWo2cGNVSHBQUG1qYVFGdGtBcWQ1bkQ1Y3JGd1czYmUzd1o5ZG95UnAxYUlBbDhpSWR3RU1sYWduTk1wTHhjU2Q4a05xYURKaExMZnZXSjQ4bHhaaGRkUWxRV2k1Y0thTGl4YVRMMDdJMW5qZXpORnh3Y1JSemUwTFZzSDdnZFV1Ync5QVFkUWUyWjlqbXc2ZUxEUHUxNkVLTFc0d3I4ZVV3R2FnMFZJejVqWE9fc3Boa2luNjl4aThDRXJQMk50SXVVc01HRjlwNTlEWEY4YjQyTDJYVkhwLWlLQzM3b25lX0hLakkwQVdSZTFtOHN4T1I1UFM3S2w1ajVSRVZwNHVNOWUtVEtGdDBzN3RUYjVseHZCUGdlS2QxOGlBYWN0QXlJZDhsdS1EQ0tlUEs1WWFXcm10UXRJZTVxTDBrOFdaT05GdmNhdDhRMEQ5WlEtV1FjdUJCdk1DN0hONzU3Uk9qVENWeEpNWnlKQmQ0bmZOQWRyNjdpMjZaV0pGUll4RDR6TDVtTkdZSVd6RHpfUkdZZ18yVUpvbW5jWnZIRg?oc=5",
-        "publisher": "SAMAKAL",
-        "category": "Politics",
-        "published": "2026-12-08T06:29:00+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "0c819b8f69c2d28d152b",
-        "title": "প্রমাণ করতে চাই, দলীয় সরকারের অধীনেও সুষ্ঠু নির্বাচন সম্ভব: সিইসি - Jugantor",
-        "summary": "প্রমাণ করতে চাই, দলীয় সরকারের অধীনেও সুষ্ঠু নির্বাচন সম্ভব: সিইসি Jugantor",
-        "content": "প্রমাণ করতে চাই, দলীয় সরকারের অধীনেও সুষ্ঠু নির্বাচন সম্ভব: সিইসি Jugantor",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wUXFuNklPbVl3SHUwbElPTnpKUnJzZ0hCOEdiMmFVNHpic0I5RjBmRVN6T2xwaXJwWVFUblBpRDI3eUxzbWtZYnlYMEVTcGJCNDZr?oc=5",
-        "publisher": "Jugantor",
-        "category": "Politics",
-        "published": "2026-12-08T06:21:16+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "c5b5c38b5572ce412a41",
-        "title": "ভোট খারাপ হলে ইসির সঙ্গে ক্ষমতাসীন দলের ভাবমূর্তিও ‘ক্ষুণ্ন হবে’, বললেন সিইসি - bdnews24.com",
-        "summary": "ভোট খারাপ হলে ইসির সঙ্গে ক্ষমতাসীন দলের ভাবমূর্তিও ‘ক্ষুণ্ন হবে’, বললেন সিইসি bdnews24.com",
-        "content": "ভোট খারাপ হলে ইসির সঙ্গে ক্ষমতাসীন দলের ভাবমূর্তিও ‘ক্ষুণ্ন হবে’, বললেন সিইসি bdnews24.com",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vaHBWd0tsUUJTMXJnTlg3Y0ZBTTd5cVppbjJ4bTNCOGJCR0dBblhpZzU5Nk5OM3dKdkFqRjZlRjVPQTAydm5qSXFEbUZOZVc1LUtQZ0s2ZC12dE15aHc?oc=5",
-        "publisher": "bdnews24.com",
-        "category": "Politics",
-        "published": "2026-12-08T06:17:00+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "5419fa529e3af42d2707",
-        "title": "ইসি প্রমাণ করবে, রাজনৈতিক সরকারের সময়ে নিরপেক্ষ নির্বাচন সম্ভব: সিইসি - এখন টিভি",
-        "summary": "ইসি প্রমাণ করবে, রাজনৈতিক সরকারের সময়ে নিরপেক্ষ নির্বাচন সম্ভব: সিইসি এখন টিভি",
-        "content": "ইসি প্রমাণ করবে, রাজনৈতিক সরকারের সময়ে নিরপেক্ষ নির্বাচন সম্ভব: সিইসি এখন টিভি",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zVUZ4YlY3dFBRS2ViRllLNTdlSTBVckJ6a3BNWjF2T1J2VTRwVTdHeGMxTTNhaEx2Y1ktUEl0UHo2YkZQVkZJYXF4bEVicER1cVVjZllhc24xeXF1SmZobVJYMGNNUQ?oc=5",
-        "publisher": "এখন টিভি",
-        "category": "Politics",
-        "published": "2026-12-08T06:14:23+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "62280c5a27c8c407db5a",
-        "title": "ইসি প্রমাণ করবে, রাজনৈতিক সরকারের সময়ে নিরপেক্ষ নির্বাচন সম্ভব: সিইসি - এখন টিভি",
-        "summary": "ইসি প্রমাণ করবে, রাজনৈতিক সরকারের সময়ে নিরপেক্ষ নির্বাচন সম্ভব: সিইসি এখন টিভি",
-        "content": "ইসি প্রমাণ করবে, রাজনৈতিক সরকারের সময়ে নিরপেক্ষ নির্বাচন সম্ভব: সিইসি এখন টিভি",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nLV81MHJsUWhuTWZRZDB3eklBbk9pX3hBWEFNYmdXU2lTVTVYRXUybE1jWFJ2azIyNHlpWlNJUzFuQW83anNLM2VvQ0JyS1pRcXlxQjd6bjctX0VJamc?oc=5",
-        "publisher": "এখন টিভি",
-        "category": "Politics",
-        "published": "2026-12-08T06:14:23+00:00",
         "lang": "bn",
         "image": ""
       },
@@ -33212,6 +33296,18 @@
         "image": ""
       },
       {
+        "id": "7f9a5d02a258eb588b3a",
+        "title": "এমপিও শিক্ষকদের জন্য বড় সুখবর, আগামী সপ্তাহে গেজেট - কালের কণ্ঠ",
+        "summary": "এমপিও শিক্ষকদের জন্য বড় সুখবর, আগামী সপ্তাহে গেজেট কালের কণ্ঠ",
+        "content": "এমপিও শিক্ষকদের জন্য বড় সুখবর, আগামী সপ্তাহে গেজেট কালের কণ্ঠ",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pQm1PbWVuQkF5SWxId1N3V29HVGp0V1Q3U0JaNVRLTXZ3NUVyZFN4c1hBZUhUZHd6TEFzcXZscWcwdEtKWW5sWnVGS0UwY04zWG8wNkxqdWJUb2stbV9sVWw5eUpkdEg3cU02UVVIWQ?oc=5",
+        "publisher": "কালের কণ্ঠ",
+        "category": "Technology",
+        "published": "2026-12-05T08:00:00+00:00",
+        "lang": "bn",
+        "image": ""
+      },
+      {
         "id": "c832a4a3e231186055a3",
         "title": "বিনামূল্যে অস্ত্রোপচারে জয়েন্ট প্রতিস্থাপন করবে থাই চিকিৎসক দল - bdnews24.com",
         "summary": "বিনামূল্যে অস্ত্রোপচারে জয়েন্ট প্রতিস্থাপন করবে থাই চিকিৎসক দল bdnews24.com",
@@ -34256,18 +34352,6 @@
         "image": ""
       },
       {
-        "id": "54299f46329dd331e3ef",
-        "title": "দ. আফ্রিকার টেস্ট দলে ফিরলেন এনগিডি, প্রিটোরিয়াস ও বেডিংহ্যাম - bdnews24.com",
-        "summary": "দ. আফ্রিকার টেস্ট দলে ফিরলেন এনগিডি, প্রিটোরিয়াস ও বেডিংহ্যাম bdnews24.com",
-        "content": "দ. আফ্রিকার টেস্ট দলে ফিরলেন এনগিডি, প্রিটোরিয়াস ও বেডিংহ্যাম bdnews24.com",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MZ1ZzajVTYVFHd0x3UHpfRWxUZ2tZcXhET1p1SmZGX0F3RXpZMWFYck93NkFUQkRUOWJFTzhDdUswVDJ5M2FIcWI0RHIzNk9rSXBzLVdwRTNIQQ?oc=5",
-        "publisher": "bdnews24.com",
-        "category": "Cricket",
-        "published": "2026-12-04T13:31:00+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
         "id": "2ee0a3da683ab7bb76fe",
         "title": "ঢাকা এলিভেটেড এক্সপ্রেসওয়েতে একদিনে যান চলাচলের রেকর্ড - দ্য ডেইলি স্টার বাংলা",
         "summary": "ঢাকা এলিভেটেড এক্সপ্রেসওয়েতে একদিনে যান চলাচলের রেকর্ড দ্য ডেইলি স্টার বাংলা",
@@ -34988,30 +35072,6 @@
         "image": ""
       },
       {
-        "id": "7cad79ee4f7ff7f5e291",
-        "title": "আইপিএলের চূড়ান্ত নিলামে জায়গা পেলেন না কোনো বাংলাদেশি ক্রিকেটার - dhakapost.com",
-        "summary": "আইপিএলের চূড়ান্ত নিলামে জায়গা পেলেন না কোনো বাংলাদেশি ক্রিকেটার dhakapost.com",
-        "content": "আইপিএলের চূড়ান্ত নিলামে জায়গা পেলেন না কোনো বাংলাদেশি ক্রিকেটার dhakapost.com",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16dVVYUk9zbUdkeUR6Y21oUGxqYnZmdUZRNUQ4aWk0RmZ0OU9STWVFMjZmSEVHM0ZHVldSdzZlcHJlMGxYOE81ODQtdVJZR21L?oc=5",
-        "publisher": "dhakapost.com",
-        "category": "Sports",
-        "published": "2026-12-04T02:14:49+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
-        "id": "87fe916f96caacc6baa9",
-        "title": "আজকের খেলা: ৪ ডিসেম্বর ২০২৬ - Jugantor",
-        "summary": "আজকের খেলা: ৪ ডিসেম্বর ২০২৬ Jugantor",
-        "content": "আজকের খেলা: ৪ ডিসেম্বর ২০২৬ Jugantor",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBILU8yLTRBMFVVYkRNVEpwenlTa2NKQXdhand6QUI0WnBYdkptTHJyQTJZQ1VJTlBVR19RcVdsV0h4ZlJHRzBGZkNDcmRxcTFy?oc=5",
-        "publisher": "Jugantor",
-        "category": "Sports",
-        "published": "2026-12-04T01:56:01+00:00",
-        "lang": "bn",
-        "image": ""
-      },
-      {
         "id": "4b44dc4a62b7600a8625",
         "title": "জলবায়ু আইন সংশোধন ও নতুন কর্মপরিকল্পনা চায় সংসদীয় ককাস - Bangla Tribune",
         "summary": "জলবায়ু আইন সংশোধন ও নতুন কর্মপরিকল্পনা চায় সংসদীয় ককাস Bangla Tribune",
@@ -35022,31 +35082,127 @@
         "published": "2026-12-04T01:20:03+00:00",
         "lang": "bn",
         "image": ""
-      },
-      {
-        "id": "f08188c2242b87d1ebfc",
-        "title": "মেসির কোলে থাকা সেই শিশুই আজ ফুটবলের নতুন বিস্ময়! - ভিডিও | জাগোনিউজ২৪.কম - Jagonews24",
-        "summary": "মেসির কোলে থাকা সেই শিশুই আজ ফুটবলের নতুন বিস্ময়! - ভিডিও | জাগোনিউজ২৪.কম Jagonews24",
-        "content": "মেসির কোলে থাকা সেই শিশুই আজ ফুটবলের নতুন বিস্ময়! - ভিডিও | জাগোনিউজ২৪.কম Jagonews24",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jVkhDai1mSzllVVdzSmdiU1J0aGNZQ01OUWNPQzl1Q1o3Tkx4MDFHWWJhUFFGVGlERTJoZnNzWnBMOFVpM0ZDSkFObnJhN09XcWluVkJOaXdUN3c?oc=5",
-        "publisher": "Jagonews24",
-        "category": "Football",
-        "published": "2026-12-03T22:13:41+00:00",
-        "lang": "bn",
-        "image": ""
       }
     ]
   },
   "articles": [
     {
+      "id": "3a05a8bd7bf0981dfd41",
+      "title": "Premier League: 10 things to look out for this weekend - The Guardian",
+      "summary": "Premier League: 10 things to look out for this weekend The Guardian",
+      "content": "Premier League: 10 things to look out for this weekend The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVjFQUnUyZkNqMUZITDBOYXVHZWlZVXk5blFfZG5pWXVubC03aDBYSjFlMUl5UWNuNXNqNUtaYkE5ZlJDRnAyRThveE5RVFNiU0hIdE9YdjRXTGpwNElVV2FTZVRKZ2stRl91YjlZVnRzRjBUWEFxczRISk81V0FPVlJVMFJxWWI5UDZ5Y0xkUmVzc0NfeEhURnVsTUY5a0UyQmVsVQ?oc=5",
+      "publisher": "The Guardian",
+      "category": "Football",
+      "published": "2026-12-18T00:03:00+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "34b86d1d95862781166d",
+      "title": "Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments - Deadline",
+      "summary": "Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments Deadline",
+      "content": "Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments Deadline",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkV5WHlYYm1VeXR0N0xQT1VLUjZMQTZ3VE8yWDV1clp4QUVMYkZOYTQxSGVkZGtkUHVvQ3libF81LXVxdDlJNnpQdmJ1M1JlZXFpWmJBVzFVM1lFNG1GQUd6Y29VNGNycjBlZGtkdmVBM2lSdkY0MEc5V1pxa2h3WjRGbHBuR0U?oc=5",
+      "publisher": "Deadline",
+      "category": "Movies & TV",
+      "published": "2026-12-17T22:04:00+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "ba0f8de37a34e928ff55",
+      "title": "MarketWatch: Stock Market News - Financial News - MarketWatch",
+      "summary": "MarketWatch: Stock Market News - Financial News MarketWatch",
+      "content": "MarketWatch: Stock Market News - Financial News MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
+      "publisher": "MarketWatch",
+      "category": "Markets & Finance",
+      "published": "2026-12-17T21:55:25+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "7cb87945860b642ea180",
+      "title": "Donald Trump - AP News",
+      "summary": "Donald Trump AP News",
+      "content": "Donald Trump AP News",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5",
+      "publisher": "AP News",
+      "category": "Politics",
+      "published": "2026-12-17T21:07:45+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
       "id": "2d5c98d0bdf89b31dd41",
-      "title": "Burnham promises to scrap Lords in policy-packed 10-year plan - BBC",
-      "summary": "Burnham promises to scrap Lords in policy-packed 10-year plan BBC",
-      "content": "Burnham promises to scrap Lords in policy-packed 10-year plan BBC",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details - BBC",
+      "summary": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details BBC",
+      "content": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETEVCYi1yeU1XM0x3V3Q3a21EcFh5UFJrcnpRM3Y4VVIzMTd5UEpNTE1meHZ2N2szNlRCZnprLVMxcDg2YWJIbS1kZmpKeHpiM0R1LW82VGV3Vms?oc=5",
       "publisher": "BBC",
       "category": "Politics",
-      "published": "2026-12-17T18:41:42+00:00",
+      "published": "2026-12-17T20:47:12+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "78aa1656af967f168bd9",
+      "title": "Science’s 2026 Breakthrough of the Year: AI transforms math - Science | AAAS",
+      "summary": "Science’s 2026 Breakthrough of the Year: AI transforms math Science | AAAS",
+      "content": "Science’s 2026 Breakthrough of the Year: AI transforms math Science | AAAS",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01Y3BsU2dMbGtWS1N0Y3BtSEdReUt5OGVSNVRrbm1jTS0tOTRkVmEtZkFrWjFhZG5NbTBxVXFpTmxQbEV4SUZUMGJHdkFwWUpkRmROOXhRYVc2WE1zbVJiTGZOSGFnRkNo?oc=5",
+      "publisher": "Science | AAAS",
+      "category": "Science",
+      "published": "2026-12-17T19:21:58+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "70e1c892d5e2f0dd0108",
+      "title": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 - Cricbuzz",
+      "summary": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 Cricbuzz",
+      "content": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WTVRyOEp5R3JPRFJxTGlEN3djcjJDT0w1Z2tYaEoza1BaVUQyblg5b2VoY0d5Zks0NGNsREFQQWo4c3d1SUpjdWYtdjZMY3VZakVOWlc3S1B6QTFxdWtrVzRzMjdtbVVhWld4V3ZQR096NGd4M2ZnZFN3?oc=5",
+      "publisher": "Cricbuzz",
+      "category": "Cricket",
+      "published": "2026-12-17T19:11:08+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "ff44a7a505941079a4a9",
+      "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them - Nature",
+      "summary": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them Nature",
+      "content": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tU210MFgtelQ2WUZFVEsxOHBmYnRseGRNQWl2NnBYMlo5elA1bXU0Wmx3c3hESHM2dEFTNEJfV2tDcmdpa3kzRWRWRkFqc0RrX3JucmRCcTdCX1RYd09F?oc=5",
+      "publisher": "Nature",
+      "category": "Science",
+      "published": "2026-12-17T19:01:31+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "3976d8873fdf5bfcb2c2",
+      "title": "Entertainment & Arts - BBC",
+      "summary": "Entertainment & Arts BBC",
+      "content": "Entertainment & Arts BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIb2tGblBBcDNpYjVaZUZETDFfbWZpMFhOdHZMU3BuZ29OTFYzWXZFa3JFOVlsRC10UERRRXNpejNHUEdGOHFsTGZvY1NzMm13V25XZDloUTh5dw?oc=5",
+      "publisher": "BBC",
+      "category": "Entertainment",
+      "published": "2026-12-17T18:45:37+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "de4fb0f79aff8619285f",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models - TechCrunch",
+      "summary": "Mistral takes aim at China’s open AI dominance with two new models TechCrunch",
+      "content": "Mistral takes aim at China’s open AI dominance with two new models TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5",
+      "publisher": "TechCrunch",
+      "category": "Artificial Intelligence",
+      "published": "2026-12-17T18:29:37+00:00",
       "lang": "en",
       "image": ""
     },
@@ -35063,18 +35219,6 @@
       "image": ""
     },
     {
-      "id": "70e1c892d5e2f0dd0108",
-      "title": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 - Cricbuzz",
-      "summary": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 Cricbuzz",
-      "content": "Jhathavedh Subramanyan Auction Price & Team - IPL 2027 Cricbuzz",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WTVRyOEp5R3JPRFJxTGlEN3djcjJDT0w1Z2tYaEoza1BaVUQyblg5b2VoY0d5Zks0NGNsREFQQWo4c3d1SUpjdWYtdjZMY3VZakVOWlc3S1B6QTFxdWtrVzRzMjdtbVVhWld4V3ZQR096NGd4M2ZnZFN3?oc=5",
-      "publisher": "Cricbuzz",
-      "category": "Cricket",
-      "published": "2026-12-17T18:00:21+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
       "id": "5486830d3d941b3b950e",
       "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation - AP News",
       "summary": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation AP News",
@@ -35087,14 +35231,50 @@
       "image": ""
     },
     {
-      "id": "ba0f8de37a34e928ff55",
-      "title": "MarketWatch: Stock Market News - Financial News - MarketWatch",
-      "summary": "MarketWatch: Stock Market News - Financial News MarketWatch",
-      "content": "MarketWatch: Stock Market News - Financial News MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
-      "publisher": "MarketWatch",
-      "category": "Markets & Finance",
-      "published": "2026-12-17T15:54:41+00:00",
+      "id": "d08c0fbfc5c046c97d33",
+      "title": "Saudi Arabia buried two executed Bangladeshis without Dhaka’s knowledge: ministry - The Daily Star",
+      "summary": "Saudi Arabia buried two executed Bangladeshis without Dhaka’s knowledge: ministry The Daily Star",
+      "content": "Saudi Arabia buried two executed Bangladeshis without Dhaka’s knowledge: ministry The Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSlR3OF9lcWdZY3RjNXFLOEktR0RPUlU4dk9QV1FiUlNhNHk3Nk9adGJ1VHhMci10QnZMSG9HWWtDYk5iQ1NuSGRXM2RyX2lfSEl5WlVLdWZwTHdVRGVZR0diX1FncDBZMUpOZlR6UURIRnZSWjRJSGhFeGtsOGFZYzBGS3JfdmdGYjlmMFNBeFlLZHJRTDFha1E2UjBhSi1QOExHUkR3M2xXeHEyV3FlRDF3N0FfUVNpdmtJREpfMTBVNTVSc3pqNUUyRmNIT3Vucm1tVDdDY0xoeHJvRXBYSA?oc=5",
+      "publisher": "The Daily Star",
+      "category": "Bangladesh",
+      "published": "2026-12-17T17:02:45+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "f9a2a2e4aa2a549326f1",
+      "title": "News in Bangladesh | Most Popular Newspaper in BD - Prothom Alo English",
+      "summary": "News in Bangladesh | Most Popular Newspaper in BD Prothom Alo English",
+      "content": "News in Bangladesh | Most Popular Newspaper in BD Prothom Alo English",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QbkhpbXE0RXgtcWp4aWpjSDd5b2I4T3F6MkI3cjBDTk9vSEZkVlMwNFZwbDVjbWFLX0I1N0lqdlNrZ3NWbkhncDZYMVM?oc=5",
+      "publisher": "Prothom Alo English",
+      "category": "Bangladesh",
+      "published": "2026-12-17T14:40:55+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "cf6a76355da83ecbebfd",
+      "title": "At a glance: What's in Andy Burnham's 10-year plan? - BBC",
+      "summary": "At a glance: What's in Andy Burnham's 10-year plan? BBC",
+      "content": "At a glance: What's in Andy Burnham's 10-year plan? BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IdUZLdDRyNE9OejZKajV4a2IzT1R4cXI4VU5SeEx4REdqaWV0SU5lM3pCTEgxZnhQYU5PT210OWZUbUdpelhjVnFRYlJEREloZndDY2h0MGZuX0k?oc=5",
+      "publisher": "BBC",
+      "category": "Politics",
+      "published": "2026-12-17T14:24:29+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "13420c3c296d24c5aac8",
+      "title": "THR Charts - The Hollywood Reporter",
+      "summary": "THR Charts The Hollywood Reporter",
+      "content": "THR Charts The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DOUhYZTVTYlBIU3lGbWQ0akJYbnNtMnJxY1VPeXBEd1FQSWtrSWlCdHNEeFNNUW54aktkY2FqaVlKMTRjanNtZlVHYk54MkNQdjJOOEhB?oc=5",
+      "publisher": "The Hollywood Reporter",
+      "category": "Movies & TV",
+      "published": "2026-12-17T14:15:51+00:00",
       "lang": "en",
       "image": ""
     },
@@ -35143,6 +35323,18 @@
       "publisher": "Eurogamer.net",
       "category": "Gaming",
       "published": "2026-12-17T14:00:00+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "fcf6d006e53518e1aa1e",
+      "title": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly – video - The Guardian",
+      "summary": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly – video The Guardian",
+      "content": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly – video The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUVJVVNlMUFRdVhEb0tONzAyNzA0c0RCTWtiSjYtMnJhTmtiNEhYeXMxTzBCRkpOb3lQZTl1aDRnRzFFbkdCcElkcUVsU2FWajlKSDFnMkI4d0VJMlFocHVqWF9aeVJZWU5LN0Y4dG9wVS1NamFVNjZYSXE3S2RfdzdRN21LOTdKNnZQZFl0aVREaWZqTm12c3hGV2Vld0pzSXZZLXB4RmNlMWhuOVRQWHJhb0NhajBlMGptaFV6ZTc0emgxT2ZtNw?oc=5",
+      "publisher": "The Guardian",
+      "category": "Football",
+      "published": "2026-12-17T13:50:00+00:00",
       "lang": "en",
       "image": ""
     },
@@ -35291,6 +35483,18 @@
       "image": ""
     },
     {
+      "id": "b96b9f7ceabd37d66c07",
+      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see - MarketWatch",
+      "summary": "The stock market is pricing in almost double the recession risk that Wall Street economists see MarketWatch",
+      "content": "The stock market is pricing in almost double the recession risk that Wall Street economists see MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaThjX0JPaEdIM1piUGc0RXdBcElSaGk1V3Yxa1pSd0VsMWNJZXhYUGJkdWZWQUZ4REJYMjh6OEI1aXNjVy1ZVVBfai0tOVRNVDByUUpXUVMta0VDcjFCNG1MU0hLWVRPeXVETk51R1JRRmU5SGpyaDk5eWlybTF4SERiTlhKU2R2ZjFjQkpweFBha2UtTUF1SDJTLTlwWFYyZV90X1dTSTZmLVBaREtfaDI2Q0RzcFpySjBYcDRoRTNhVXhSemU2MXhwdm5Tc0c0a2VoQw?oc=5",
+      "publisher": "MarketWatch",
+      "category": "Markets & Finance",
+      "published": "2026-12-17T09:51:00+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
       "id": "ca8374b5abe75d561f2a",
       "title": "These 10 charts show what changed in AI in 2026 - MIT Technology Review",
       "summary": "These 10 charts show what changed in AI in 2026 MIT Technology Review",
@@ -35303,6 +35507,18 @@
       "image": ""
     },
     {
+      "id": "74c28d4c0b305ff46fd1",
+      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more - ESPN",
+      "summary": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more ESPN",
+      "content": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more ESPN",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pPOW90S3lHZXlyNGtLcGozdDhMQkg3Y3d0aU5UcnNnSWdSQ1pmNjIzOFVXVnZXcEZ1MmRFYUJPNzRMdm93OXZYdVJyY1dJbDdSaXZfaHd4bGhQeGZTYnR0LTFiRTBUNDVOdWdldnZIMlBEWlk5VndodF9lSGxuV3J4X21RYjV2cHlldXdDdm9vaFdiVU5Z?oc=5",
+      "publisher": "ESPN",
+      "category": "Football",
+      "published": "2026-12-17T08:00:00+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
       "id": "e59022d65358fef395a5",
       "title": "France - AP News",
       "summary": "France AP News",
@@ -35311,6 +35527,18 @@
       "publisher": "AP News",
       "category": "Politics",
       "published": "2026-12-17T07:45:22+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "76a484c68e2c9e791606",
+      "title": "Samsung to expand Texas chip investment to $133 billion, add three more plants - Reuters",
+      "summary": "Samsung to expand Texas chip investment to $133 billion, add three more plants Reuters",
+      "content": "Samsung to expand Texas chip investment to $133 billion, add three more plants Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
+      "publisher": "Reuters",
+      "category": "World News",
+      "published": "2026-12-17T04:56:53+00:00",
       "lang": "en",
       "image": ""
     },
@@ -35387,6 +35615,42 @@
       "image": ""
     },
     {
+      "id": "515759fd3825b10ceba4",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop - TechCrunch",
+      "summary": "Meta’s Muse can now make images and videos, so brace for holiday AI slop TechCrunch",
+      "content": "Meta’s Muse can now make images and videos, so brace for holiday AI slop TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJCSms5ZEJJMjZqSVJPVmM1YkdhT29yZFhIaEMtWmxYbHRaZDYtRWJLUUM4YWdDMEN6VDBmdzUwVnJoYUlWZk1KQ1FTZzZzckg0YjItWGZSb0I4N1RiQm1vS2o3OWM5cGZSbXJ0WDNuX2t3TE9aRmNxb3pZaXZtWDd4WV9jejRDaGJUcktQNTBHSjN5NVdaS1FCQnRZcmV1QnZwTFYxOTQ?oc=5",
+      "publisher": "TechCrunch",
+      "category": "Artificial Intelligence",
+      "published": "2026-12-17T01:09:22+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "764538ba6f996a03b7fb",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch",
+      "summary": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive TechCrunch",
+      "content": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5",
+      "publisher": "TechCrunch",
+      "category": "Artificial Intelligence",
+      "published": "2026-12-17T00:21:58+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "3d909b5b20973e7e682b",
+      "title": "Hubble Space Telescope - NASA (.gov)",
+      "summary": "Hubble Space Telescope NASA (.gov)",
+      "content": "Hubble Space Telescope NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCbkktbVc0MlZ0RG83bzI0THZaajQtYkxPTHN0YXhjR0tNT3RQUWJKSm9fYi1wZ2VjT1dERkFsWVVCRlh5b01BTnRzeF9vWm12OFE?oc=5",
+      "publisher": "NASA (.gov)",
+      "category": "Space",
+      "published": "2026-12-16T23:37:15+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
       "id": "46877bf617c363031df6",
       "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months - Carbon Brief",
       "summary": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months Carbon Brief",
@@ -35435,18 +35699,6 @@
       "image": ""
     },
     {
-      "id": "13420c3c296d24c5aac8",
-      "title": "THR Charts - The Hollywood Reporter",
-      "summary": "THR Charts The Hollywood Reporter",
-      "content": "THR Charts The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DOUhYZTVTYlBIU3lGbWQ0akJYbnNtMnJxY1VPeXBEd1FQSWtrSWlCdHNEeFNNUW54aktkY2FqaVlKMTRjanNtZlVHYk54MkNQdjJOOEhB?oc=5",
-      "publisher": "The Hollywood Reporter",
-      "category": "Movies & TV",
-      "published": "2026-12-16T21:58:15+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
       "id": "af80eeba8bab4b157676",
       "title": "EXCLUSIVE: Goya Foods explores options including sale, sources say - Reuters",
       "summary": "EXCLUSIVE: Goya Foods explores options including sale, sources say Reuters",
@@ -35491,18 +35743,6 @@
       "publisher": "TechCrunch",
       "category": "Technology",
       "published": "2026-12-16T20:48:54+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "3d909b5b20973e7e682b",
-      "title": "Hubble Space Telescope - NASA (.gov)",
-      "summary": "Hubble Space Telescope NASA (.gov)",
-      "content": "Hubble Space Telescope NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCbkktbVc0MlZ0RG83bzI0THZaajQtYkxPTHN0YXhjR0tNT3RQUWJKSm9fYi1wZ2VjT1dERkFsWVVCRlh5b01BTnRzeF9vWm12OFE?oc=5",
-      "publisher": "NASA (.gov)",
-      "category": "Space",
-      "published": "2026-12-16T20:27:29+00:00",
       "lang": "en",
       "image": ""
     },
@@ -35675,6 +35915,18 @@
       "image": ""
     },
     {
+      "id": "7a73f955e58d47f6344e",
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry - CNBC",
+      "summary": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry CNBC",
+      "content": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry CNBC",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWNUbGI0YzB2WVJDdjA0VEYtVm9zU3BlRnRXUUlUMzVfOU5hWjRjc3B5SG5tV0xmd3F1WnVGUE5ZaGtTX2wzbUtKdExBMGRabkhyMlBral9QQ2hTYWNTRVZMbzVCUUsxN01FdktFWGVrcUFfUzlRMkVLcTBid2dveVVkb3owUnBCU0c4cXNfLWpjdGVGd3BLOFo1dWXSAaIBQVVfeXFMUGlmV1NaMGN4dTljWS13TjVMMWhwNnBVQ1k5bmI4ZXJSWm9nRGxHSFVPRG83YXFySEhIYkJzOWNKcDcwWnZGZ0RPalVMREhhQ3RmY2dGQkV3QkRydWttXzBYMWRuek9pQmFmREtHZzNQYjZMV2NfWlJTd0dzNGM1bGpoM2pscGU2VVVWbjBmS01ZemZNUjhUQWR4d1hHWkdxMUZB?oc=5",
+      "publisher": "CNBC",
+      "category": "Markets & Finance",
+      "published": "2026-12-16T17:23:58+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
       "id": "156e54554763227608d1",
       "title": "‘Harry Potter And The Philosopher’s Stone’ Red Carpet Premiere Photos - Deadline",
       "summary": "‘Harry Potter And The Philosopher’s Stone’ Red Carpet Premiere Photos Deadline",
@@ -35707,6 +35959,18 @@
       "publisher": "Sky & Telescope",
       "category": "Space",
       "published": "2026-12-16T16:25:36+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "20bff021272f37872be1",
+      "title": "How Nahid Rana came in late, and earned big in the IPL auction - Cricbuzz",
+      "summary": "How Nahid Rana came in late, and earned big in the IPL auction Cricbuzz",
+      "content": "How Nahid Rana came in late, and earned big in the IPL auction Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWNzNWc3ei1xR2Z0eDdOTGpUeFhHbUhNaURmcnZkNEhYdDhNMmg4QWN2MEgwTzFJV19pRVByYkRma1p1Q0dGU213RGZSNjNNdGIzSXJQRDdhdHVNNE5pNldsZUFZeVN3MHF3Z3RZaHpJdi1iaTM1Y2R6MkdlQ1VWbFlPZjhaQ2JsbXl4U2syQmVVMjNDWU8xMktaOFU5WHlTcWxYc1I4MGVkYi1RejVOa0psMG05WUVWeXc?oc=5",
+      "publisher": "Cricbuzz",
+      "category": "Cricket",
+      "published": "2026-12-16T16:17:25+00:00",
       "lang": "en",
       "image": ""
     },
@@ -35875,6 +36139,18 @@
       "publisher": "Eurogamer.net",
       "category": "Gaming",
       "published": "2026-12-16T15:01:40+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "e6003e8f2665327b42b1",
+      "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table - The Guardian",
+      "summary": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table The Guardian",
+      "content": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQkY4MHZPYV9oZk1uZTlGek1yc1Z0ZlhCOHNPUWdTRERCR0Z6SU5rNWJObzJhUldXNUNNMjI1MG9YXzI3V0tnR1p2NG1fUjVXNzhNcTZBWTg0UGsyOGZHVFBfQlM3QlpuWW0xZmVDc091UjhvdDN6SGk5ZWdXMWJUcDJGRnFkUnhKeUVfX3FCQzJwZ2EtUEpsNlRCMzE0c1R5U0FTbG81aHFhSjJBVWc?oc=5",
+      "publisher": "The Guardian",
+      "category": "Football",
+      "published": "2026-12-16T15:00:00+00:00",
       "lang": "en",
       "image": ""
     },
@@ -36271,6 +36547,18 @@
       "publisher": "CNBC",
       "category": "Markets & Finance",
       "published": "2026-12-16T10:12:03+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "b5552ec285a688530706",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs - BBC",
+      "summary": "UK inflation rate holds steady as cheaper fuel offsets higher food costs BBC",
+      "content": "UK inflation rate holds steady as cheaper fuel offsets higher food costs BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90cUhsVlZVNm5fTEgzZjltU3piV3I3NHV3VGlQbDVXSGY0QlR1VVBORXJhcGpRYkh6OUJiYTY3dzAxSUI2NkhrU0pnd0RXaG5Rc0hQbG9NTUVHSm8?oc=5",
+      "publisher": "BBC",
+      "category": "Economy",
+      "published": "2026-12-16T09:11:30+00:00",
       "lang": "en",
       "image": ""
     },
@@ -37223,6 +37511,18 @@
       "image": ""
     },
     {
+      "id": "9e145dc56a91382a871d",
+      "title": "Man City appeal: Is this the beginning of the end or just the end of the beginning? - BBC",
+      "summary": "Man City appeal: Is this the beginning of the end or just the end of the beginning? BBC",
+      "content": "Man City appeal: Is this the beginning of the end or just the end of the beginning? BBC",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tRFBQTFNGVE1COFNEcF9aQWh5YlZmZWI5UThGcmF1NmNCT01hakQ1M096eS14LUxVbFl3eWRld1JvWWlxcjNZdzFBckZkaW5ZVUJ1eWd2Mjc3ZVEyeHRvdHo1NENjMm1R?oc=5",
+      "publisher": "BBC",
+      "category": "Football",
+      "published": "2026-12-15T14:41:19+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
       "id": "02c9584cbfc1c31e710c",
       "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us! - The Guardian",
       "summary": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us! The Guardian",
@@ -37351,6 +37651,18 @@
       "publisher": "BBC",
       "category": "Football",
       "published": "2026-12-15T13:11:14+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "18841778b293484e8ab6",
+      "title": "The Witcher 4 Developer Isn’t Worried About Appealing To Everyone - GameSpot",
+      "summary": "The Witcher 4 Developer Isn’t Worried About Appealing To Everyone GameSpot",
+      "content": "The Witcher 4 Developer Isn’t Worried About Appealing To Everyone GameSpot",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUl6T0xQUmJqWXBHU19FekpkWFRXOHBla05VY1oxYUpvLUtvTXFuQ1NOUXJQenFPdi00bWJpdnhyZUFzMFRzSThhcUV5Vm00aklZZnlLd2tuaVNkMDdaall0ZWEyV3lua2Nhejk4TEVHZmJSN3RZSno2MEJSZ293NzJPQXRvcF9KNTBSZ3ZrMk4wWXJGU2ZCRmJjQk1vcEdJ?oc=5",
+      "publisher": "GameSpot",
+      "category": "Gaming",
+      "published": "2026-12-15T13:08:37+00:00",
       "lang": "en",
       "image": ""
     },
@@ -39031,18 +39343,6 @@
       "publisher": "Reuters",
       "category": "Business",
       "published": "2026-12-14T06:46:00+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "f9a2a2e4aa2a549326f1",
-      "title": "News in Bangladesh | Most Popular Newspaper in BD - Prothom Alo English",
-      "summary": "News in Bangladesh | Most Popular Newspaper in BD Prothom Alo English",
-      "content": "News in Bangladesh | Most Popular Newspaper in BD Prothom Alo English",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QbkhpbXE0RXgtcWp4aWpjSDd5b2I4T3F6MkI3cjBDTk9vSEZkVlMwNFZwbDVjbWFLX0I1N0lqdlNrZ3NWbkhncDZYMVM?oc=5",
-      "publisher": "Prothom Alo English",
-      "category": "Bangladesh",
-      "published": "2026-12-14T05:59:42+00:00",
       "lang": "en",
       "image": ""
     },
@@ -44075,6 +44375,18 @@
       "image": ""
     },
     {
+      "id": "38da9c978a45022bb8bc",
+      "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds - BBC",
+      "summary": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds BBC",
+      "content": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLWVBZVUk3bXJYRXducVljdnBOb29IMktfTlpvNWkxQTV2ajlvSjhaMkJJRHlCRjlCdTM0UzA2c1dSSXpIVVRWNDAxcEU0Z2JGa0tELWJnUmVjdnM?oc=5",
+      "publisher": "BBC",
+      "category": "Health",
+      "published": "2026-12-09T08:00:00+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
       "id": "7b39933a0e8c1b9a1057",
       "title": "Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position? - ESPN",
       "summary": "Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position? ESPN",
@@ -44203,18 +44515,6 @@
       "publisher": "The Daily Star",
       "category": "Bangladesh",
       "published": "2026-12-09T02:46:23+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "38da9c978a45022bb8bc",
-      "title": "CIA meddled in Havana syndrome inquiry, congressional panel finds - BBC",
-      "summary": "CIA meddled in Havana syndrome inquiry, congressional panel finds BBC",
-      "content": "CIA meddled in Havana syndrome inquiry, congressional panel finds BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLWVBZVUk3bXJYRXducVljdnBOb29IMktfTlpvNWkxQTV2ajlvSjhaMkJJRHlCRjlCdTM0UzA2c1dSSXpIVVRWNDAxcEU0Z2JGa0tELWJnUmVjdnM?oc=5",
-      "publisher": "BBC",
-      "category": "Health",
-      "published": "2026-12-09T02:01:04+00:00",
       "lang": "en",
       "image": ""
     },
@@ -46775,18 +47075,6 @@
       "image": ""
     },
     {
-      "id": "3976d8873fdf5bfcb2c2",
-      "title": "Entertainment & Arts - BBC",
-      "summary": "Entertainment & Arts BBC",
-      "content": "Entertainment & Arts BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIb2tGblBBcDNpYjVaZUZETDFfbWZpMFhOdHZMU3BuZ29OTFYzWXZFa3JFOVlsRC10UERRRXNpejNHUEdGOHFsTGZvY1NzMm13V25XZDloUTh5dw?oc=5",
-      "publisher": "BBC",
-      "category": "Entertainment",
-      "published": "2026-12-07T08:59:09+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
       "id": "ef5587b75cce8ac696da",
       "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival - Reuters",
       "summary": "India's SpiceJet auditors flag 'significant doubt' over airline's survival Reuters",
@@ -47491,6 +47779,18 @@
       "publisher": "Reuters",
       "category": "World News",
       "published": "2026-12-05T20:19:59+00:00",
+      "lang": "en",
+      "image": ""
+    },
+    {
+      "id": "f2ccabc7261e01c29b58",
+      "title": "v ICC World XI Cricket Team Records & Stats - Cricinfo",
+      "summary": "v ICC World XI Cricket Team Records & Stats Cricinfo",
+      "content": "v ICC World XI Cricket Team Records & Stats Cricinfo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWxqckNnX2JtZG5meVZqamRpOEdmNU1MeW0wbkdPUzdGY1RuYzloU0FMYXJsVkFYa3dadktSdWdzeGxIdnNydUdHOWZOMjZ3RV9BdW5YTy1wMVpSM0R3eFkyZEZrcXpDbEJCTUxHYWZvVTk2T1JxbVhMUWlmcHdTRnZFMl9qU3pGSVp5Z2xnN3hYTmlTdnVYbUh1ZnUzT3RFTzY3RlR5bkdDNk5FWERVU0lERU5wbGpS?oc=5",
+      "publisher": "Cricinfo",
+      "category": "Cricket",
+      "published": "2026-12-05T20:12:17+00:00",
       "lang": "en",
       "image": ""
     },
@@ -49279,342 +49579,6 @@
       "publisher": "CNBC",
       "category": "Markets & Finance",
       "published": "2026-12-04T00:53:00+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "a349ff5fa101fc5fe6af",
-      "title": "Federal judge suspends part of Michigan ‘money out of politics’ law - AP News",
-      "summary": "Federal judge suspends part of Michigan ‘money out of politics’ law AP News",
-      "content": "Federal judge suspends part of Michigan ‘money out of politics’ law AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXdTWlNqcFhrNjAwVktyc3NkdklBVXVPMHNUMFdYT2t2Z2xZOFBFNXRyV0w5UW91cUdIYkRoZ1RxU1hxMHhQYldxZzVpbE5sOUQ1eVdhbmRicC1FZmVKZ2VKY2VDaE9HU2RqV3dwTXFfQV90VTM2SW53X0RBMjlmYlBOM1o2SmlNODVuc1NCSF9LeWZaTU9nVVZZMXg?oc=5",
-      "publisher": "AP News",
-      "category": "Politics",
-      "published": "2026-12-04T00:11:00+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "74b0aa047261a72708b6",
-      "title": "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
-      "summary": "Wall Street ends mixed after US senators grill Nvidia CEO Reuters",
-      "content": "Wall Street ends mixed after US senators grill Nvidia CEO Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-      "publisher": "Reuters",
-      "category": "Markets & Finance",
-      "published": "2026-12-04T00:07:42+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "19df51874c748f18c1ef",
-      "title": "Trump Administration Scraps Biden-Era Guidance on AI Bias in Schools - Education Week",
-      "summary": "Trump Administration Scraps Biden-Era Guidance on AI Bias in Schools Education Week",
-      "content": "Trump Administration Scraps Biden-Era Guidance on AI Bias in Schools Education Week",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUF3X21VUVV1TV96dDJ5VU10X0FqRHA1eTNmeVVTalpSUGtTUXRFSXpIYnJ4NElEbHFqNkZrUDlicWhlSThYMzV5alFLbVJJLTc2UGJYSEhDRDZpQk9aN2RfRXRVdTJRTGdjalZhLWJDMlRUQXpsWnM0TUxCMmE0ZDdOMTI0cWRXLUtuM2UyWmw0N0NHTjdOTHVIaENxZWZCZHdrckw3M1JJUDBpQmVV?oc=5",
-      "publisher": "Education Week",
-      "category": "Education",
-      "published": "2026-12-04T00:01:53+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "96329310999800bf4f43",
-      "title": "Silicon Valley, is this your king? - The Verge",
-      "summary": "Silicon Valley, is this your king? The Verge",
-      "content": "Silicon Valley, is this your king? The Verge",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVpYYWZlblRmd2t1WlFCdEEyc040LW1iZ2xQYmE2Wms2T1J5VlAtbDFiM2JXTU9tOEI0WXlnanFYcWFLOElZZVBRdHdWX05WWUNRaU9rOWtyaWZaUE9iMlNvWXNaRVU2M2dKTVdBYUVGbjh4bzVRVks3UmdfTDhrbU13dVVVcW5uRFZaby1IUjVKNzhfNnUxbzN6cFF4RjAwNHhyMFRiTQ?oc=5",
-      "publisher": "The Verge",
-      "category": "Artificial Intelligence",
-      "published": "2026-12-03T23:15:00+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "7fbee61a7bd2c4c83973",
-      "title": "Rumors of the encryption AI apocalypse keep coming - The Verge",
-      "summary": "Rumors of the encryption AI apocalypse keep coming The Verge",
-      "content": "Rumors of the encryption AI apocalypse keep coming The Verge",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMk5vNmszQTlrTDh0RG9iMzEzeHpSd045NWJPYks3SGRudWhiZ0dRSXRnY0RZd1l5UTFCejB1Z3p5LVNtaEg3bFkyZmhNYXE5cld6czJYUlBiQkgyRTQwQW5id3RVQzZwRE1xODlCNkNFb3ZqSjVnOC12Slp6d1FQMDQxOS10Z29CZUc5NDhwc3p5UQ?oc=5",
-      "publisher": "The Verge",
-      "category": "Artificial Intelligence",
-      "published": "2026-12-03T22:59:14+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "356416d9eb0b3646c5eb",
-      "title": "Streaming Ratings: ‘The Body’ Doubles (Almost) in Second Week on Netflix - The Hollywood Reporter",
-      "summary": "Streaming Ratings: ‘The Body’ Doubles (Almost) in Second Week on Netflix The Hollywood Reporter",
-      "content": "Streaming Ratings: ‘The Body’ Doubles (Almost) in Second Week on Netflix The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0l3em14VDVYcEE5TFZkOExZV1JVMXpzS3p6U09fNmhjZDNPcEJleUZOMHRfSWF0amFTS01MUzBiQnlPamFxYVI3U09WMTlXTDdMT1F2NDJQZ05WTUJGSVcxckNhTW1DLS0wQV9zUHJRN2Z2ekxkSkdLdTBCUEVBcjVLWlZDcklmTzk2TXB2bC1Yb1E?oc=5",
-      "publisher": "The Hollywood Reporter",
-      "category": "Movies & TV",
-      "published": "2026-12-03T22:32:35+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "dfddbf73f3c0451861f2",
-      "title": "UK to Ban Ransom Payments & Mandate Incident Reporting - Dark Reading",
-      "summary": "UK to Ban Ransom Payments & Mandate Incident Reporting Dark Reading",
-      "content": "UK to Ban Ransom Payments & Mandate Incident Reporting Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFE3b2FMT0VCS1QyNi1mcmVUZDZaTE90eGllQWFwM013ek1kQk9McGRtNnBPVkZ4UUlWVTZtTFg2TUppSjVqYU15MTZralFVMjRveVRfd0tuQkF2TzF2aGVNZ3N0UjM0MFoyQUstV1FuVDBFSnN6YkVfNFE5UnBwc3pmdDNZQ3ZCc2x6SmFTZG5McTRIektRRjY2b2R1akZJZk15SA?oc=5",
-      "publisher": "Dark Reading",
-      "category": "Cybersecurity",
-      "published": "2026-12-03T21:42:17+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "e135aae68470a4648255",
-      "title": "Tech is on high alert over encryption threats—here’s what you need to know - Scientific American",
-      "summary": "Tech is on high alert over encryption threats—here’s what you need to know Scientific American",
-      "content": "Tech is on high alert over encryption threats—here’s what you need to know Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkVoSnVFZnNMUlR2OGZZLXE3dlk3NGhNMy1YMmttWTczS2hQeDA2YjJ3em4zZm5NRE5XVVpiSDcwQTRXLUl1QnZNZFl4cExLMWNxZzk5bGFJOThsZjFGeDhaN1NxZXBzSnZzRTNyWEtOOEU1UDBiaHVWdWxYNzluZFh4QTI1OGFnNkZITzlVUVYwOVdwTTYtdTB1SGZOZ1lyY1FIWjgtOWtRckt6YWhmbEZ2NlUwR19X?oc=5",
-      "publisher": "Scientific American",
-      "category": "Science",
-      "published": "2026-12-03T21:38:00+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "c7d3d2a6a2a23b8aa493",
-      "title": "Twitch’s new CEO says gaming prepared him to become an executive - The Verge",
-      "summary": "Twitch’s new CEO says gaming prepared him to become an executive The Verge",
-      "content": "Twitch’s new CEO says gaming prepared him to become an executive The Verge",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUzMwUWpzT29XV0UyMWU0ZzRHMktkLWhXWnliOXZFWGltMF8teEhBUUtibXU3aWp0LTVGblloVzl0ak9oNU1LUXl3dmFfOF9qelpjWHRzV0NuMHJmRWZUeTZEdl9JSFRSMnc1UXoyMGh2NTF1RlQxdWZTdXRFMkluTA?oc=5",
-      "publisher": "The Verge",
-      "category": "Technology",
-      "published": "2026-12-03T21:33:10+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "957deaeec23dd1b6e290",
-      "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks. - MarketWatch",
-      "summary": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks. MarketWatch",
-      "content": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks. MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcHpOQldPXzdocVMwS2U0aDY2WWdYWUx0a2p3Tk1KMVVFX3p0b0MyNFFZdnE5a3JZWFNIUmJtX1FmT2I3UkxKMmZFM3lHeEt2OXk4dEV6NldwRXppbDRIQmp5Q1VUVkFIRnJCQ0ZEY0RjRFVHZTRQbG5nNFNxclRUSUwtOVFNUHZZSmFUMW1ISWFLWTAydjAycEVSX1VVc3FicTRoSUFHb2JNS2FHQVdfS1I1c0N4azZMaldoc0VoMU9SaUd4N3ZZ?oc=5",
-      "publisher": "MarketWatch",
-      "category": "Markets & Finance",
-      "published": "2026-12-03T21:29:00+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "0d74041f01fb2a10fde6",
-      "title": "The big November jobs report will be released Friday. Here's what to expect - CNBC",
-      "summary": "The big November jobs report will be released Friday. Here's what to expect CNBC",
-      "content": "The big November jobs report will be released Friday. Here's what to expect CNBC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qNDhEMlZXc2hVcVRwTTE4SS1TZUV3VHNXOHh5QVFJOGh1MVE3aHloOXFLclk0QThOOEhoZ09MQ0xYWDBGMk1pUll1Smp5SFZPTG9ZYWdubE5zZTVRbGR2M1liWmFBV1BpV293ZVZvS0Fsa0lsVXpUR0lTTEFsMUHSAYQBQVVfeXFMTzdxRmhDUzI2M1g4OXhDM1VuWWJib1k3ejBGZ1d4TTEwcGhIWndJNWpXMndZYWVZcFYxWG1SZnRBM3BDU0lTZDZrNDhTQmo4b05kR3Z3eEtZRmREVFBuZ19VT2N5WEFRenc1dTE3S1pxb3hvYmI3a09jS21jeGdIUDczYl9X?oc=5",
-      "publisher": "CNBC",
-      "category": "Economy",
-      "published": "2026-12-03T21:28:10+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "d62cdc22e7f1b6bf8c48",
-      "title": "'They're Getting Quite Forceful About It' – Nintendo Reportedly Pushing Developers to Use Game Key Cards - IGN",
-      "summary": "'They're Getting Quite Forceful About It' – Nintendo Reportedly Pushing Developers to Use Game Key Cards IGN",
-      "content": "'They're Getting Quite Forceful About It' – Nintendo Reportedly Pushing Developers to Use Game Key Cards IGN",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0hXZDl2bU4zNG4zdWZjLUwwS3dpN25ySGttT01BSlVXam1kenlRUUl6V0UxWHZ3ZG1UQW51M1FDUjBFNU9xWnpWalVWb0tHTTh4TW9zYlJLZGhlN19mSmFNbzZKZ1hHUWE4WVJaeFN2MHRJN19TTUdPMmwxR293cXpENEI4LWxQYnJLZ1N1STVpcmc4dTB3?oc=5",
-      "publisher": "IGN",
-      "category": "Gaming",
-      "published": "2026-12-03T21:26:15+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "ea237e9d5449f40de2d0",
-      "title": "What We Missed: 1Password Breached Via GitHub Account - Dark Reading",
-      "summary": "What We Missed: 1Password Breached Via GitHub Account Dark Reading",
-      "content": "What We Missed: 1Password Breached Via GitHub Account Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWlpQ2kxRDVDczV5SDlMbTNzbFB6TDFENEFoc2NHZHh2dmpWZ0lBZWZlN1RNWkdpajExN05QWnhnWm1NR25qT0ExbnNpZ2ZjaThsVEdTUFVVN21Sc2VIVzBVX2V6M3IzT2pmRThJMlZLR1d0aHVGYUFsbU05T2ZicWt5MG9RazRkcmVMOXJ0WVNXS3pRbzdKUDl1aGZmclgxelN4aGxIcjJKSWs?oc=5",
-      "publisher": "Dark Reading",
-      "category": "Cybersecurity",
-      "published": "2026-12-03T21:10:27+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "9aed263f88138f12a9d7",
-      "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise - Bloomberg.com",
-      "summary": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise Bloomberg.com",
-      "content": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNHYTRDeHlxOGRYWUlpRHdUY2swREFSQXlBLTZ2czZGeDFsOTdUZXk5eURZX3d4cndmekFvUUlJdU9kbGluZXVBUUwzY0FubUZRRDRsRG5adHBCVW10cU84ZXRFT1lleDZtbDVLVnB0T01GRGFUUkRadGlRZFdXTXVLcUhQQVFDX0FZOXJJa05SYjM0RFVIZlphUlAzdnlqVzRHMjFtWUkzWFlRa3Rxd1dlYw?oc=5",
-      "publisher": "Bloomberg.com",
-      "category": "Business",
-      "published": "2026-12-03T21:06:05+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "530227212f7b52fdfae0",
-      "title": "The curious cargo of Pleistocene mariners - Science | AAAS",
-      "summary": "The curious cargo of Pleistocene mariners Science | AAAS",
-      "content": "The curious cargo of Pleistocene mariners Science | AAAS",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmQkNCamEwMHltQ1A0dmJteGlSeXNmTzFTaXpLbU9ORm9Yb2tSZ3hUZ2FsbElrcjJrcW9FU1BfcUVIX1ZrV2MzM0x3cFBHODJmVzBQVFY5X3ZhZjlUOUxHUw?oc=5",
-      "publisher": "Science | AAAS",
-      "category": "Science",
-      "published": "2026-12-03T21:02:53+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "657eeec9703c6b0f3688",
-      "title": "GameStop's Massive and Controversial Game Informer Auction Bids Exceed $100 Million - IGN",
-      "summary": "GameStop's Massive and Controversial Game Informer Auction Bids Exceed $100 Million IGN",
-      "content": "GameStop's Massive and Controversial Game Informer Auction Bids Exceed $100 Million IGN",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSGhWd1pOVFlOamZUeHI2aHBqdm5lbkpRLVVQVnBnTC0xQ2hraFBiNlN4MF9UNllNcUJtZEQ1aGM3QW1ENkUyN1ZXRXdXQzBYQ1ZOdS0xM1RpTUk2UGptbWZUWjBoNEZBY09jemZIY3VERGxmcEhEVFRfUzBUdnJCSWRyUWxVcDFWdEJvbUI0RUtnNFkzSVlfci04QkF5N0R2OUhzMnpvWTVYRjhIZVBucXFuS0hCRWpMTDZ1enlGN3lnZF91NHN1Z0w2SVZqYjJIMGQxZ3Znb0h0Snc?oc=5",
-      "publisher": "IGN",
-      "category": "Gaming",
-      "published": "2026-12-03T20:57:33+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "2f8a9efdfc7dc06eab59",
-      "title": "Why David Jason has addressed online rumours - BBC",
-      "summary": "Why David Jason has addressed online rumours BBC",
-      "content": "Why David Jason has addressed online rumours BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JSmM3TWpfWTRsQ1VhNlBHMVBlaF9lLUJlMldHRXYwcVBsOUN1dTVQV2NWRGk2Y20zNm1hZkhORFJQVkV0ZnVJdGRnZDhGaVNCaVBYQ080TmU?oc=5",
-      "publisher": "BBC",
-      "category": "Entertainment",
-      "published": "2026-12-03T20:36:58+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "899ebd6f93f2782ca04b",
-      "title": "US-backed peacekeeping force to enter Gaza within 60 days, commander says - Reuters",
-      "summary": "US-backed peacekeeping force to enter Gaza within 60 days, commander says Reuters",
-      "content": "US-backed peacekeeping force to enter Gaza within 60 days, commander says Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkRGQUFwSFJNS0t2Z3poUy1MVmx6ZjdlaUlxUFBkdzRCX2owSFZ4SUlpVTBNcERNUi1JUHFWaU5oTkNzT0lFT1RRQXEwZkNTcmR1LUtmeXZZb1JVUkZnb3hTNkIzYTBFekZnTlNXODZDZklQcldpQ0NoeE9USWEzM3RpTjMwajM2Z2FXTFJxRi0yZW1aZm1GRGJvd2EtZ3VRbDlQd2hvTWhyMnZVSmQ2RQ?oc=5",
-      "publisher": "Reuters",
-      "category": "World News",
-      "published": "2026-12-03T20:24:44+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "0d84d97983e4655ef6db",
-      "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them - CNBC",
-      "summary": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them CNBC",
-      "content": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEVvMDUtQTBzSW1saVNiVDlaOExRY3AyaGphRldlZ3BRamRHX3g5U0tvNFlOMC1vOGw3WTAwLU01RUNKODdPMWtHNXIzZWRURVBDZkpJUXNLeGNFTGtfVnI1NnFoS2swWkhvRlhEZlhTMXhrNjFTREVYS0h3QUwtWVpTNNIBiAFBVV95cUxOdGl0cXRaZ0MyaHVCZUJ0V2FVZGRZd0RGdlVNSjZOVHBfcTVBRlJRNVFFTWctRFhudTNyczlFcG53S21WRUU5SkkzNktodUJsaVhtXzBxSGhKUk1STXJwaGRkRXBsT1dLamdlNDFHWklTNlltNHRfVVNtODQwaFcyWEV1NS03Mkkt?oc=5",
-      "publisher": "CNBC",
-      "category": "Business",
-      "published": "2026-12-03T20:08:54+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "9bf28995766b29545503",
-      "title": "Nvidia ransomed again, crew claims execs didn’t care - The Register",
-      "summary": "Nvidia ransomed again, crew claims execs didn’t care The Register",
-      "content": "Nvidia ransomed again, crew claims execs didn’t care The Register",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1FMaUgyanNjOEF3REE2VkRoa3ozM3Y3ckEtYlBCb1Q4UEZ1eEVKcUc5ZzZ6MlFfZFZ0empISG9DQUR1Z0t5M1NaQk9oQTl5aDRNQnlocGdhTG1vR29zNkFUcHlyTGhuM0JEYlpQaGgyVVRsSDNzdThPbmVaaG5nakRPa3h2RDFlVGV0cDlaaW9tWlJaZ0hKd3V3ckhLUzF4Wk9zZnpiZkt6X1MwUFE?oc=5",
-      "publisher": "The Register",
-      "category": "Cybersecurity",
-      "published": "2026-12-03T20:07:51+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "768927358b8d3891e2e5",
-      "title": "Mulder, Bracewell among 41 new additions to IPL 2027 auction list - Cricbuzz",
-      "summary": "Mulder, Bracewell among 41 new additions to IPL 2027 auction list Cricbuzz",
-      "content": "Mulder, Bracewell among 41 new additions to IPL 2027 auction list Cricbuzz",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVDF4b3NHSVZVbFpUaFBQVkJ4R1lJZzdteTFjbFpnUFFhX1lwbDB3Vkphc0JvVUF0UjA5R2ZJZGMtUzdJLWJ4OExiYmI2dlY4UmtsamNtbmZPa245YnRsc2FOWVVLVXpHMF9UekNtMHp6dDNrWE1XZjRwTkdWMURaVWtCOF8ySlhSNEtmSzZtVWNsbnB5TXpVWXJPNUttSVA5Z1hkMFN5NmtGNFdQNWtQaHR6LTBSaG9oY1RTZDJ2QVN1eVZabGtwUkE3X00tQQ?oc=5",
-      "publisher": "Cricbuzz",
-      "category": "Cricket",
-      "published": "2026-12-03T20:05:56+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "8061b62901109c8168fb",
-      "title": "AFI Names Top Films, TV of 2026: ‘Disclosure Day,’ ‘Cupertino’ ‘Cliff Booth’ Among Picks - The Hollywood Reporter",
-      "summary": "AFI Names Top Films, TV of 2026: ‘Disclosure Day,’ ‘Cupertino’ ‘Cliff Booth’ Among Picks The Hollywood Reporter",
-      "content": "AFI Names Top Films, TV of 2026: ‘Disclosure Day,’ ‘Cupertino’ ‘Cliff Booth’ Among Picks The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2pzWWRzbHI3cW5US0NXX1V2SHRHT0xpZEpVdnhkdnFuUVFFekh4cHRnQ18tdGdveXVFTzBveFhnQlRHSG1JRC01WFhIeHNBeWlIYW5NRXZmbzYwNUV0M0hKdUVablJ2aDVrLUxjeWpCenA1cWdSZmRhU20ycTdaUUI4UHJkMk1veFA0Y0V6ZTczMEFNaURQNGhCU1dvRHBoa0E?oc=5",
-      "publisher": "The Hollywood Reporter",
-      "category": "Movies & TV",
-      "published": "2026-12-03T20:02:49+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "3a7f367890196eccd3d7",
-      "title": "AFI Awards TV Top 10: ‘The Pitt’, ‘Widow’s Bay’ & ‘DTF St. Louis’ Among Honorees - Deadline",
-      "summary": "AFI Awards TV Top 10: ‘The Pitt’, ‘Widow’s Bay’ & ‘DTF St. Louis’ Among Honorees Deadline",
-      "content": "AFI Awards TV Top 10: ‘The Pitt’, ‘Widow’s Bay’ & ‘DTF St. Louis’ Among Honorees Deadline",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QcUhQSTNWRW5rX2hpXzh5eDRGNHFoVE5EeUp3MGEzVmtvb1QtTXZwbXYxd1F5Y0UwMzJwaFJHVXN3bkhnbEtGUXBGQm11bE96Z0JhTWtMTFhjNHBaOVRxcE5PbnVvUHhQd0dkM1c5VUV2dlA1?oc=5",
-      "publisher": "Deadline",
-      "category": "Movies & TV",
-      "published": "2026-12-03T20:00:00+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "aff4a57cfcad7052666c",
-      "title": "AFI Awards Top 10 Films Of 2026 List - Deadline",
-      "summary": "AFI Awards Top 10 Films Of 2026 List Deadline",
-      "content": "AFI Awards Top 10 Films Of 2026 List Deadline",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fRTZBOGoxcHNuMGcyeTJxVFhmZ3I1VVIwRHBac1lkLV80VVgtc2d3WWhtODljMnlsUGgtTEg2VGFCUHhTMk5VV2V5Z1FVbHhYZWFWSHZhclBKeW5UMzJaTHQ2RTY0ZG5DZUNwb2YzdWpJSzNUZVRZRA?oc=5",
-      "publisher": "Deadline",
-      "category": "Movies & TV",
-      "published": "2026-12-03T20:00:00+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "44b947bc100c08d54d64",
-      "title": "The persistence of memory in health AI - Science | AAAS",
-      "summary": "The persistence of memory in health AI Science | AAAS",
-      "content": "The persistence of memory in health AI Science | AAAS",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPbjFrZERNRUhqR3lOOXRRTkluNmlyMk9tYk5YMi1EWGdXRmZuWEN6MjhHMWw4aXYtcG50eUQtTndxek5lWG01Ql9KOHBDRXJKUE5fSzN3Q0xFR3VCMTdkTQ?oc=5",
-      "publisher": "Science | AAAS",
-      "category": "Science",
-      "published": "2026-12-03T19:55:32+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "bfa21838d9267fa1adc7",
-      "title": "‘Garfield’ Sets Premiere With ’11 Days of Catmas’ Holiday Teaser (TV News Roundup) - Variety",
-      "summary": "‘Garfield’ Sets Premiere With ’11 Days of Catmas’ Holiday Teaser (TV News Roundup) Variety",
-      "content": "‘Garfield’ Sets Premiere With ’11 Days of Catmas’ Holiday Teaser (TV News Roundup) Variety",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRklPTDdRMl9LODVHVk5OWkRzdm1yNWpoaDd3UjRhZDNpejAwV0w2UWtCamNhWDVDUjdwd0hOWUVoUXVZa3JRX29jbjBVYzVRdHhUSzMzQXZOX0lRZUJlM29SM0RnaUJFZUhwMlVuMVE0ci12MVRXa3JGSEFoajhMag?oc=5",
-      "publisher": "Variety",
-      "category": "Movies & TV",
-      "published": "2026-12-03T19:54:00+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "eb415760104de117f077",
-      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs - Ars Technica",
-      "summary": "Ukraine’s robot missions and Russian war casualties both reach record highs Ars Technica",
-      "content": "Ukraine’s robot missions and Russian war casualties both reach record highs Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFVQcUROZUF4RTFVTHFncUJ2eXBGOU1MenFJY0dUVXlBYWxLYlU4cXZGQnRkNXBlWndpaUYySmJjVXFFc2I1bmpPS0Fzbll6bHExM2pUYXQ3X3FHcC1Cem92YkFPWGlxUUF6UWoxY0JzRDVhMElVUExZc2NYV2k2LVcxOC1qYkRpWDhVSHVtZEt2SHdGVWM3S0pjdXd3azhhTHFNYUlHUmtmZzBNbC1PUEVsMFhHZw?oc=5",
-      "publisher": "Ars Technica",
-      "category": "Technology",
-      "published": "2026-12-03T19:50:34+00:00",
-      "lang": "en",
-      "image": ""
-    },
-    {
-      "id": "92382c4b592a9cda0dbd",
-      "title": "Ancient islanders ferried wallabies across the open sea - Science | AAAS",
-      "summary": "Ancient islanders ferried wallabies across the open sea Science | AAAS",
-      "content": "Ancient islanders ferried wallabies across the open sea Science | AAAS",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVUtbm43TU1nQUc3SXAxNjRpRkZPWVNidElkU3RUUjhaS1dhY3NraGRZYW1qaHdOT1duSGhvaGl2cERGWGxOc1VNVkx6WXNjWmlpcVBvcXRsQ25OOTRUaDlTZGIyZnZVNk1jZ1pGbzF5dmNVRXI1SnRrZG5ZOUdHLUpEYzQwRTB6RzBKdzBDYTh6M2pxWXc?oc=5",
-      "publisher": "Science | AAAS",
-      "category": "Science",
-      "published": "2026-12-03T19:50:00+00:00",
       "lang": "en",
       "image": ""
     }
